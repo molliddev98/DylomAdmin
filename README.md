@@ -4,7 +4,7 @@
 
 > DylomAdmin **gratis untuk semua** dan akan tetap gratis.
 
-**Versi terbaru:** v2.9.3 · 91 command · PC & HP
+**Versi terbaru:** v2.9.4 · 91 command · PC & HP
 
 ---
 
@@ -29,7 +29,7 @@
 
 - **Kotak command + autocomplete.** Ketik `fre` lalu muncul saran `freeze <pemain>`. Tekan **Tab** di PC atau ketuk saran di HP. Nama pemain cukup ditulis sebagian.
 - **Panel admin (`;panel`)** dengan tab **Akses** (beri/cabut rank), **Banned** (daftar & unban, ban pemain offline), **Role**, **Assets**, **Detect** (anti-exploit), dan **Tema**. Bagian bawah panel menampilkan **Ping, Region, Versi, Memory, FPS, Error & Warn**.
-- **Detect (anti-exploit):** server memantau **fly** dan **speed di atas 80 stud/detik** dari pemain yang tidak punya rank. Pemain mencurigakan tampil **merah** lengkap dengan score dan tombol **Kick / Ban**, dan staf online langsung mendapat notifikasi. Pemain ber-rank tidak dipantau.
+- **Detect (anti-exploit):** server memantau **fly** dari pemain yang tidak punya rank: berjalan di udara lebih dari **20 detik** tanpa `;fly`. Jumppad dan animasi map tidak terdeteksi. Pemain mencurigakan tampil **merah** lengkap dengan score dan tombol **Kick / Ban**, dan staf online langsung mendapat notifikasi. Pemain ber-rank tidak dipantau.
 - **8 tema warna gradient:** Silver, Royal Gold, Velvet Rose, Ice Blue, Emerald, Amethyst, Crimson, Sunset. Dipilih di panel dan tersimpan per akun admin.
 - **Semua jendela & tombol bisa digeser**, dan ukurannya menyesuaikan HP / tablet.
 - **Efek hukuman dengan sound:** freeze (balok es), jail (penjara jatuh dari langit), smite (petir), nuke, rocket, dan rope (**rantai**, termasuk tergantung saat terbang).
@@ -298,7 +298,7 @@ Bagian bawah panel menampilkan **Ping · Region server · Versi · Memory · FPS
 | **Banned** | Semua ban (permanen, sementara, server) beserta alasan, pelaku & tanggal. Tombol **Unban**, dan **Ban** pemain offline lewat username / UserId |
 | **Role** | Urutan role & jumlah command-nya. **Ketuk role** untuk melihat anggotanya |
 | **Assets** | Isi `Config/Assets`. Tombol **Ambil** untuk mengambil tool |
-| **Detect** | Semua pemain & status rank-nya. Pemain tanpa rank yang **fly** (melayang > 4 detik tanpa `;fly`) atau **speed di atas 80 stud/detik** mendapat score. Score ≥ 50 = baris **merah** + notifikasi ke staf. Pemain ber-rank tidak dipantau. Tombol **Kick**, **Ban**, **Reset**. Diperbarui otomatis tiap 3 detik |
+| **Detect** | Semua pemain & status rank-nya. Pemain tanpa rank yang **fly** (berjalan di udara total lebih dari 20 detik tanpa `;fly`) langsung merah: score ≥ 50 + notifikasi ke staf. Waktu di udara tanpa bergerak tidak dihitung dan direset saat mendarat, jadi jumppad & animasi aman. Speed tidak dideteksi. Pemain ber-rank tidak dipantau. Tombol **Kick**, **Ban**, **Reset**. Diperbarui otomatis tiap 3 detik |
 | **Tema** | 8 tema gradient (Silver, Royal Gold, Velvet Rose, Ice Blue, Emerald, Amethyst, Crimson, Sunset). Tersimpan per akun admin |
 
 Semua tombol di panel menjalankan command biasa, jadi cek rank tetap dilakukan di server.
@@ -360,7 +360,7 @@ Ketik **`;version`** di game untuk mengecek versi yang sedang dipakai.
 - Teks dari pemain (alasan, pesan, pengumuman, PM) **difilter sesuai aturan Roblox**.
 - Ban memakai **Ban API resmi Roblox** dengan DataStore sebagai cadangan.
 - Tidak memakai `require(assetId)`, `loadstring`, atau `getfenv`/`setfenv` di kode DylomAdmin. HttpService **hanya** dipakai sekali saat server menyala untuk membaca **Region** server (ip-api.com) yang tampil di panel. Kalau HTTP Requests tidak aktif, Region tampil `-` dan semua fitur lain tetap jalan.
-- **Detect** dihitung di server: exploit fly dan speed tetap terdeteksi walaupun script di sisi client dimatikan. Pemain yang punya rank tidak dipantau dan tidak pernah memicu notifikasi.
+- **Detect** dihitung di server: fly dari app/executor pihak ketiga tetap terdeteksi walaupun script di sisi client dimatikan. Pemain yang punya rank tidak dipantau dan tidak pernah memicu notifikasi.
 - Data remote yang tidak valid dicatat sebagai `[KEAMANAN]` di `;logs`.
 
 ---

@@ -4,7 +4,7 @@
 
 > DylomAdmin **gratis untuk semua** dan akan tetap gratis.
 
-**Versi terbaru:** v2.9.1 · 91 command · PC & HP
+**Versi terbaru:** v2.9.3 · 91 command · PC & HP
 
 ---
 
@@ -29,7 +29,7 @@
 
 - **Kotak command + autocomplete.** Ketik `fre` lalu muncul saran `freeze <pemain>`. Tekan **Tab** di PC atau ketuk saran di HP. Nama pemain cukup ditulis sebagian.
 - **Panel admin (`;panel`)** dengan tab **Akses** (beri/cabut rank), **Banned** (daftar & unban, ban pemain offline), **Role**, **Assets**, **Detect** (anti-exploit), dan **Tema**. Bagian bawah panel menampilkan **Ping, Region, Versi, Memory, FPS, Error & Warn**.
-- **Detect (anti-exploit):** server memantau fly, speed, dan teleport dari pemain yang tidak punya rank. Pemain mencurigakan tampil **merah** lengkap dengan score dan tombol **Kick / Ban**, dan staf online langsung mendapat notifikasi.
+- **Detect (anti-exploit):** server memantau **fly** dan **speed di atas 80 stud/detik** dari pemain yang tidak punya rank. Pemain mencurigakan tampil **merah** lengkap dengan score dan tombol **Kick / Ban**, dan staf online langsung mendapat notifikasi. Pemain ber-rank tidak dipantau.
 - **8 tema warna gradient:** Silver, Royal Gold, Velvet Rose, Ice Blue, Emerald, Amethyst, Crimson, Sunset. Dipilih di panel dan tersimpan per akun admin.
 - **Semua jendela & tombol bisa digeser**, dan ukurannya menyesuaikan HP / tablet.
 - **Efek hukuman dengan sound:** freeze (balok es), jail (penjara jatuh dari langit), smite (petir), nuke, rocket, dan rope (**rantai**, termasuk tergantung saat terbang).
@@ -37,7 +37,7 @@
 - **Restart server** (`;restart`): semua pemain otomatis pindah ke server baru, bersama-sama.
 - **Fly & noclip** untuk PC dan HP.
 - **Bring / tp rapi** dalam formasi baris, tetap tertata walau 30+ pemain dan saat admin sedang terbang.
-- **Clone avatar** dari username (online maupun offline) yang berjalan mengikutimu, **spectate** dengan tombol **Keluar** di layar, dan **ESP** untuk melihat badan pemain tembus tembok dari jarak sejauh apa pun.
+- **Clone avatar** dari username (online maupun offline) yang berjalan mengikutimu (tembus, tidak bisa ditabrak), **spectate** dengan tombol **Keluar** di layar, dan **ESP** untuk melihat badan pemain tembus tembok dari jarak sejauh apa pun.
 - **Hide overhead:** sembunyikan semua UI di atas kepala pemain dari sistem apa pun.
 - **Hitung mundur (`;timer`)** untuk semua pemain, lengkap dengan sound.
 - **Pesan pribadi (`;pm`)** yang tetap tampil sampai pemain menutupnya.
@@ -234,8 +234,8 @@ Kalau nama sebagian cocok dengan **lebih dari satu** pemain, command ditolak dan
 | `;to <pemain>` | Pindah ke posisi pemain (alias `goto`) |
 | `;bring <pemain>` | Bawa pemain ke posisimu |
 | `;tp <pemain> <pemain>` | Pindahkan pemain ke pemain lain, contoh `;tp all me` |
-| `;clone <username> [jumlah]` / `;unclone [all/username]` | Clone avatar username (online/offline) yang mengikutimu, maks. 5 sekali & 20 per server, contoh `;clone Szeenva 2` |
-| `;spectate <pemain>` / `;unspectate` | Tonton kamera pemain. Keluar lewat tombol **Keluar** di layar (alias `spec`, `view`) |
+| `;clone <username> [jumlah]` / `;unclone [all/username]` | Clone avatar username (online/offline) yang mengikutimu, tembus & tanpa nama di atas kepala. Maks. 5 sekali & 20 per server, contoh `;clone Szeenva 2` |
+| `;spectate <pemain>` / `;unspectate` | Tonton kamera pemain, juga yang posisinya jauh (StreamingEnabled). Keluar lewat tombol **Keluar** di layar (alias `spec`, `view`) |
 | `;esp [pemain]` / `;unesp` | Garis tepi + nama & jarak pemain tembus tembok sejauh apa pun, hanya terlihat olehmu. Tanpa nama = semua pemain (alias `outline`, `highlight`) |
 | `;hideoverhead [pemain]` / `;showoverhead` | Sembunyikan / tampilkan semua UI di atas kepala & nama. Tanpa nama = dirimu sendiri (alias `hideoh`, `showoh`) |
 | `;timer <waktu> [judul]` / `;stoptimer` | Hitung mundur untuk semua pemain dengan sound, maks. 1 jam, contoh `;timer 60`, `;timer 5m Mulai lomba`, `;timer 1m30s` (alias `countdown`) |
@@ -274,7 +274,7 @@ Kalau nama sebagian cocok dengan **lebih dari satu** pemain, command ditolak dan
 | `;disco` / `;undisco` | Pencahayaan satu server berganti warna seperti disko |
 | `;music <asset id> [kecepatan]` / `;stopmusic` | Putar musik satu server, kecepatan 0.1 sampai 3, contoh `;music 1837849285 1.2` (alias `musik`, `play`) |
 | `;vote <pemain> <pilihan,pilihan> <pertanyaan>` | Voting 30 detik, hasilnya tampil sebagai grafik. Pakai `_` untuk spasi di pilihan, contoh `;vote all ya,tidak,nanti_saja Lanjut ke map 2?` (alias `poll`) |
-| `;viewguis <pemain>` / `;unviewguis` | Lihat GUI di layar pemain (salinan tanpa script) |
+| `;viewguis <pemain>` / `;unviewguis` | Lihat GUI di layar pemain secara live (salinan tanpa script). `;viewguis me` untuk tes dengan layarmu sendiri |
 
 ### SuperAdmin
 | Command | Keterangan |
@@ -298,7 +298,7 @@ Bagian bawah panel menampilkan **Ping · Region server · Versi · Memory · FPS
 | **Banned** | Semua ban (permanen, sementara, server) beserta alasan, pelaku & tanggal. Tombol **Unban**, dan **Ban** pemain offline lewat username / UserId |
 | **Role** | Urutan role & jumlah command-nya. **Ketuk role** untuk melihat anggotanya |
 | **Assets** | Isi `Config/Assets`. Tombol **Ambil** untuk mengambil tool |
-| **Detect** | Semua pemain & status rank-nya. Pemain tanpa rank yang **fly, speed, teleport**, menghapus script client, atau mengirim command admin lewat remote mendapat score. Score ≥ 50 = baris **merah** + notifikasi ke staf. Tombol **Kick**, **Ban**, **Reset**. Diperbarui otomatis tiap 3 detik |
+| **Detect** | Semua pemain & status rank-nya. Pemain tanpa rank yang **fly** (melayang > 4 detik tanpa `;fly`) atau **speed di atas 80 stud/detik** mendapat score. Score ≥ 50 = baris **merah** + notifikasi ke staf. Pemain ber-rank tidak dipantau. Tombol **Kick**, **Ban**, **Reset**. Diperbarui otomatis tiap 3 detik |
 | **Tema** | 8 tema gradient (Silver, Royal Gold, Velvet Rose, Ice Blue, Emerald, Amethyst, Crimson, Sunset). Tersimpan per akun admin |
 
 Semua tombol di panel menjalankan command biasa, jadi cek rank tetap dilakukan di server.
@@ -340,7 +340,12 @@ Nama command tidak boleh sama dengan command bawaan; kalau sama, addon dilewati 
 2. Di Studio, **hapus folder `DylomAdmin/Loader`** yang lama.
 3. Dari file baru, ambil **hanya folder `Loader`** dan taruh di dalam `DylomAdmin`.
 4. **Jangan ganti folder `Config`.** Pengaturan, admin, addon, dan asetmu tetap aman.
-5. Publish game.
+5. **Matikan Sandboxed.** Item dari Toolbox/Creator Store bisa masuk dengan *Sandboxed* aktif, sedangkan `Config` lama tidak. Campuran ini membuat DylomAdmin gagal start (`cannot require 'Settings' ... sandboxed`). Buka **View → Command Bar**, tempel lalu Enter:
+   ```lua
+   for _, d in ipairs(game.ServerScriptService.DylomAdmin:GetDescendants()) do pcall(function() if d.Sandboxed then d.Sandboxed = false end end) end
+   ```
+6. Tekan Play dan pastikan Output menampilkan `[DylomAdmin] v2.x.x aktif`.
+7. Publish game.
 
 Data ban & rank permanen tetap terbaca di versi baru.
 Ketik **`;version`** di game untuk mengecek versi yang sedang dipakai.
@@ -355,7 +360,7 @@ Ketik **`;version`** di game untuk mengecek versi yang sedang dipakai.
 - Teks dari pemain (alasan, pesan, pengumuman, PM) **difilter sesuai aturan Roblox**.
 - Ban memakai **Ban API resmi Roblox** dengan DataStore sebagai cadangan.
 - Tidak memakai `require(assetId)`, `loadstring`, atau `getfenv`/`setfenv` di kode DylomAdmin. HttpService **hanya** dipakai sekali saat server menyala untuk membaca **Region** server (ip-api.com) yang tampil di panel. Kalau HTTP Requests tidak aktif, Region tampil `-` dan semua fitur lain tetap jalan.
-- **Detect** dihitung di server: exploit yang fly, speed, atau teleport tetap terdeteksi walaupun script di sisi client dimatikan. Staf (pemain yang punya rank) tidak pernah ditandai merah.
+- **Detect** dihitung di server: exploit fly dan speed tetap terdeteksi walaupun script di sisi client dimatikan. Pemain yang punya rank tidak dipantau dan tidak pernah memicu notifikasi.
 - Data remote yang tidak valid dicatat sebagai `[KEAMANAN]` di `;logs`.
 
 ---

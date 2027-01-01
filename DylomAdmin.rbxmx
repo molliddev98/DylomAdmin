@@ -2,7 +2,7 @@
 	<Meta name="ExplicitAutoJoints">true</Meta>
 	<External>null</External>
 	<External>nil</External>
-	<Item class="Folder" referent="RBX08D179C2486C478298992B7ED4826F35">
+	<Item class="Folder" referent="RBX468CAC87607F4A018BE587A6F5E1C657">
 		<Properties>
 			<Content name="ExplorerIconContent">
 				<null></null>
@@ -20,7 +20,7 @@
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 		</Properties>
-		<Item class="Script" referent="RBX665B28FD9E114EF7A7082C63A7BF0215">
+		<Item class="Script" referent="RBX44BAB75706404795995668788D564325">
 			<Properties>
 				<ProtectedString name="Source"><![CDATA[--[[
 	DylomAdmin - Loader
@@ -62,7 +62,7 @@ require(script:WaitForChild("Core"))(root:WaitForChild("Config"))
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			</Properties>
-			<Item class="ModuleScript" referent="RBXCF781D1FD0504CAB86DD54C7165AA525">
+			<Item class="ModuleScript" referent="RBX089347E00C4D412C8EF4A3016A5B3953">
 				<Properties>
 					<Content name="LinkedSource"><null></null></Content>
 					<ProtectedString name="Source"><![CDATA[--[[
@@ -200,9 +200,9 @@ end
 					<int64 name="SourceAssetId">-1</int64>
 					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				</Properties>
-				<Item class="StringValue" referent="RBX8AB7504EC6854372828A01FBD5CF192B">
+				<Item class="StringValue" referent="RBX1090FF1B618E4F4080B3B83B74BCFBBB">
 					<Properties>
-						<string name="Value">2.9.4</string>
+						<string name="Value">2.9.5</string>
 						<BinaryString name="AttributesSerialize"></BinaryString>
 						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
 						<bool name="DefinesCapabilities">false</bool>
@@ -212,7 +212,7 @@ end
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					</Properties>
 				</Item>
-				<Item class="Folder" referent="RBXB038BF6FC52545A48D00A17A629A942A">
+				<Item class="Folder" referent="RBXB83CF5F524B14413BC6536BE84A87BA8">
 					<Properties>
 						<Content name="ExplorerIconContent">
 							<null></null>
@@ -230,7 +230,7 @@ end
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					</Properties>
-					<Item class="ModuleScript" referent="RBX9A50219D553448CBAC2F32938C529CCB">
+					<Item class="ModuleScript" referent="RBXCCB09406168F462F9CC30553D9605D5D">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Server/Util: fungsi bantu umum (retry, anti-spam, filter teks, log)
@@ -299,7 +299,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBX265D8B294D7B4C738EB7C6EE5B776BEE">
+					<Item class="ModuleScript" referent="RBXF391E9953A264E4FA3B14E408CFC309C">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[--[[
@@ -410,7 +410,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBX8AD1647BDC0B4105B1BD6B6766BDA365">
+					<Item class="ModuleScript" referent="RBXE6CC84A7BD70402197AED9261FEDAB75">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Server/Network: RemoteEvent / RemoteFunction ke client + validasi & anti-spam
@@ -569,7 +569,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBXF2A7497A9F7F46A6A17FEC276ECB4652">
+					<Item class="ModuleScript" referent="RBXEF94B8E78D1F42258439E3356737B852">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Server/Ranks: rank pemain (online & offline) dan siapa yang melihat tombol ";"
@@ -754,7 +754,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBXD627E42406454E38B50276B65DD289E8">
+					<Item class="ModuleScript" referent="RBXFF7F14B4EE864CF9BCA2310938D6A770">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Server/Data: DataStore (ban, rank permanen) + Ban API resmi Roblox + cari pemain offline
@@ -947,7 +947,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBX8A66840612864522BF24E089482DBB31">
+					<Item class="ModuleScript" referent="RBXF1D1C5C0C75C4D68B0410A9B8D49D726">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[--[[
@@ -1190,7 +1190,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBXCB62CC0B3ACC4862854E2C0C96339160">
+					<Item class="ModuleScript" referent="RBX0A23F0B9F4F9452C92367442DF694E6A">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[--[[
@@ -1404,7 +1404,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBXD6A47C7A8E1045859A7CBCAE435747FD">
+					<Item class="ModuleScript" referent="RBXA5CF2436D342488CB3264BB983113935">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Server/Chat: command lewat chat tidak tampil ke pemain lain + mute (TextChatService)
@@ -1457,7 +1457,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBX1FAD6CC6B5C84F0981AD6B57CCBDA559">
+					<Item class="ModuleScript" referent="RBXA7F0B2B0DCEC47B99FD597AA261B41AA">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Server/Players: pemain masuk (cek ban, GUI, rank, chat) & keluar (bersih-bersih)
@@ -1540,7 +1540,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBX84FECE75E0144663B0B7CFE9C5D0417F">
+					<Item class="ModuleScript" referent="RBX66968DDFE1B14309B06DFB16DA596D72">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[--[[
@@ -1637,7 +1637,7 @@ end
 						</Properties>
 					</Item>
 				</Item>
-				<Item class="Folder" referent="RBXF48FC3ED23A24CD3B97CFC3685D2D49B">
+				<Item class="Folder" referent="RBX10309449391F43B190C6D05157C39939">
 					<Properties>
 						<Content name="ExplorerIconContent">
 							<null></null>
@@ -1655,7 +1655,7 @@ end
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					</Properties>
-					<Item class="ModuleScript" referent="RBX3EE4969789164EE290586F9AC47909AF">
+					<Item class="ModuleScript" referent="RBX2362E2CA97A149938B1B21578A18EF6B">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Command: Moderasi (kick, ban, mute)
@@ -1835,7 +1835,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBX33CC6593ED2A478CAD217F0767A5A10C">
+					<Item class="ModuleScript" referent="RBX98DF9A8D8571416A9BD18303ABE6F348">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Command: Teleport
@@ -1990,7 +1990,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBXE4A986457D884CD7AF3C0879E4B3B367">
+					<Item class="ModuleScript" referent="RBXA1B0FFAB60B0461EAECFD91F09560473">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Command: Karakter (fly, noclip, speed, god, health, forcefield, hat, size, bighead, dll)
@@ -2527,7 +2527,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBX2E3E011241BD47798503A401A0743FF0">
+					<Item class="ModuleScript" referent="RBX2C6A2A406CB944639110105E6821B348">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Command: Utilitas (cmds, rank, announce, dll)
@@ -2905,7 +2905,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBXA4EF19FBB7AB44C9957AFB2E4BD88F40">
+					<Item class="ModuleScript" referent="RBXA11118D504D94BA1A9F0A75FE94508D0">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Command: Hukuman (freeze, jail, smite, nuke, rocket, rope = rantai)
@@ -3824,7 +3824,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBX45AD50D15FFE4207BF81EE8BDA771B18">
+					<Item class="ModuleScript" referent="RBX8F2EEB4A56F8478A927EBF618D8301F2">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Command: Efek (fire, light, smoke, neon, ice, flatten, disco, music)
@@ -4239,7 +4239,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBX1C517AE35E6F40D5B4DFF84FFDDBD90A">
+					<Item class="ModuleScript" referent="RBXD85FF3AA45044EC2A817216D3670BD47">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Command: Alat (vote, terminal, viewguis)
@@ -4471,7 +4471,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBXFFB207AD9C394E6783B5B5E0D7452D58">
+					<Item class="ModuleScript" referent="RBX24CF7AE3CC49410FA570428FF4D336AC">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Command: Timer (hitungan mundur untuk semua pemain, dengan sound)
@@ -4565,7 +4565,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBX2CB4C71AB4054A5F8565C6736FE9953A">
+					<Item class="ModuleScript" referent="RBX4B8E687E08B74BBAA262A96283CB7ADE">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Command: Clone (avatar username yang mengikuti pemanggil) & Spectate
@@ -4896,7 +4896,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBX1C0AA703FB0A4A92AB714C5DDC9029D7">
+					<Item class="ModuleScript" referent="RBX52A55EF09C0C41F990C6C3950545AD93">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Command: Overhead & ESP (;hideoverhead / ;showoverhead, ;esp / ;unesp)
@@ -4995,7 +4995,7 @@ end
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="ModuleScript" referent="RBX5D97F338027D4A93B5BC3B72215D2510">
+					<Item class="ModuleScript" referent="RBX62BC37E831A4462DA661CE1BF228E882">
 						<Properties>
 							<Content name="LinkedSource"><null></null></Content>
 							<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Command: Detect (anti-exploit) - dipantau server, dilihat di ;panel > tab Detect
@@ -5247,7 +5247,7 @@ end
 						</Properties>
 					</Item>
 				</Item>
-				<Item class="ScreenGui" referent="RBX097B024540CC4691BD5B9A4410569016">
+				<Item class="ScreenGui" referent="RBXB6DA33C6BD754101A35A4D2E4159DB62">
 					<Properties>
 						<bool name="ClipToDeviceSafeArea">true</bool>
 						<int name="DisplayOrder">40</int>
@@ -5272,7 +5272,7 @@ end
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					</Properties>
-					<Item class="LocalScript" referent="RBX644F94F8095D4D65BDDF1844654CFA30">
+					<Item class="LocalScript" referent="RBX298932AE761E4FAC85FE58BD5995C6DA">
 						<Properties>
 							<ProtectedString name="Source"><![CDATA[--[[
 	DylomAdmin - Client
@@ -5416,7 +5416,7 @@ end
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
-						<Item class="ModuleScript" referent="RBX8F0FCEFECCFF4A85AA702056C50A3F83">
+						<Item class="ModuleScript" referent="RBXD5AED49C53674B22B32AF55BB950DEFD">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Drag: geser frame dengan mouse / sentuh (tidak bisa keluar layar)
@@ -5492,7 +5492,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBX37E94FD757DC4E81980DDFD02898207D">
+						<Item class="ModuleScript" referent="RBXF22DE29E836840CCA29CA0F53CDBD812">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Notify: notifikasi (toast), pengumuman, & notif ;help untuk admin
@@ -5590,7 +5590,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBXA9A41FF997B64292A2FEDA33BB3A46BA">
+						<Item class="ModuleScript" referent="RBX3CCBFF0EE43F4F26BE428CBD06BC3E83">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Access: tombol ";" di layar (siapa yang melihat, ukuran) & posisi notifikasi
@@ -5730,7 +5730,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBXADC2096640894ADB9F68FE650DB5DDB6">
+						<Item class="ModuleScript" referent="RBX30CA09EC92704DC78F0DD7E3D6A99AB3">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Character: fly & noclip (dijalankan di client pemain itu sendiri)
@@ -5771,13 +5771,35 @@ return function(C)
 	local FlyState = remotes:WaitForChild("FlyState", 10)
 
 	local controls
+	local triedControls = false
+	-- PlayerModule bisa ada di PlayerScripts (cara lama) atau langsung di StarterPlayer (Roblox baru).
+	-- Jangan menunggu tanpa batas: kalau tidak ketemu, arah gerak dibaca dari keyboard (fallbackMove).
 	local function getControls()
-		if controls then return controls end
+		if controls or triedControls then return controls end
+		triedControls = true
 		local ok, pm = pcall(function()
-			return require(player:WaitForChild("PlayerScripts"):WaitForChild("PlayerModule"))
+			local ps = player:FindFirstChild("PlayerScripts")
+			local mod = (ps and ps:FindFirstChild("PlayerModule"))
+				or game:GetService("StarterPlayer"):FindFirstChild("PlayerModule")
+				or (ps and ps:WaitForChild("PlayerModule", 3))
+			return mod and require(mod)
 		end)
-		if ok and pm then controls = pm:GetControls() end
+		if ok and pm and pm.GetControls then
+			local okC, ctl = pcall(function() return pm:GetControls() end)
+			if okC then controls = ctl end
+		end
 		return controls
+	end
+	-- cadangan: WASD / panah (sumbu sama seperti GetMoveVector: -Z = maju)
+	local function fallbackMove()
+		local x, z = 0, 0
+		if UserInputService:GetFocusedTextBox() then return Vector3.zero end
+		if UserInputService:IsKeyDown(Enum.KeyCode.W) or UserInputService:IsKeyDown(Enum.KeyCode.Up) then z -= 1 end
+		if UserInputService:IsKeyDown(Enum.KeyCode.S) or UserInputService:IsKeyDown(Enum.KeyCode.Down) then z += 1 end
+		if UserInputService:IsKeyDown(Enum.KeyCode.A) or UserInputService:IsKeyDown(Enum.KeyCode.Left) then x -= 1 end
+		if UserInputService:IsKeyDown(Enum.KeyCode.D) or UserInputService:IsKeyDown(Enum.KeyCode.Right) then x += 1 end
+		local v = Vector3.new(x, 0, z)
+		return v.Magnitude > 1 and v.Unit or v
 	end
 
 	local FLY_TILT = 30 -- derajat badan menukik saat maju
@@ -5864,6 +5886,7 @@ return function(C)
 			local speed = flySpeed()
 			local cam = workspace.CurrentCamera
 			local mv = ctrl and ctrl:GetMoveVector() or Vector3.zero
+			if mv.Magnitude < 0.01 then mv = fallbackMove() end
 			local dir = cam.CFrame:VectorToWorldSpace(mv)
 			local up = 0
 			if UserInputService:IsKeyDown(Enum.KeyCode.Space) or jumpHeld then up += 1 end
@@ -5984,7 +6007,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBXCD5B1461CD564372B6001F263822CD4F">
+						<Item class="ModuleScript" referent="RBX5DC20B5F4B694E93992F2E166BD26EE0">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/CommandBar: kotak command, autocomplete (Tab / ketuk), kirim command
@@ -6434,7 +6457,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBX694AAB434A664FCFAD795FCE7DC4BF8E">
+						<Item class="ModuleScript" referent="RBX0E38AF3B9BC84BCD88A455B96F6FE99A">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Lists: jendela daftar (;cmds, ;admins, ;logs)
@@ -6500,7 +6523,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBX09E39D87F5F34B22B9E11AD3CF3524A0">
+						<Item class="ModuleScript" referent="RBXEC5D50C6E5CD46CBB707C01703C25125">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Stats: panel Ping, FPS, Render (;fps)
@@ -6573,7 +6596,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBX768B23D4B5AD4AAB9AB08B076882999E">
+						<Item class="ModuleScript" referent="RBX87562309B27740B08AE90C2B1A3C18F7">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Pm: jendela pesan pribadi (;pm), tetap tampil sampai ditutup
@@ -6638,7 +6661,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBXFF58ACE54E284281B96F1672CB3DF2E4">
+						<Item class="ModuleScript" referent="RBX461A08111DF844F8A5CDAC6801F57242">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Panel: panel admin (;panel) - tab Akses, Banned, Role, Assets, Detect, Tema
@@ -7164,7 +7187,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBX71A3A0CEEFE54CF0B3CAD6A0196071C6">
+						<Item class="ModuleScript" referent="RBX0475F5F18422457B9C954412D58B2FFA">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Alat: jendela ;vote (pilih & hasil) dan ;terminal.
@@ -7528,7 +7551,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBX52BBDAFD1E7A40B0A22A0E7ADCECE1EB">
+						<Item class="ModuleScript" referent="RBXE6E37C1C19284953B2B2B5E02DE03437">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/ViewGuis: ;viewguis (alias ;showguis) - tampilan GUI pemain secara live.
@@ -8368,7 +8391,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBXF9EBF26C750845EABBEF59B7465E2161">
+						<Item class="ModuleScript" referent="RBX9FCF7F9D0F284E3397D4410B9C0B9575">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Timer: tampilan hitung mundur (;timer) + sound
@@ -8521,7 +8544,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBXEBE89DA93AA54D2BB6AC993F0827485F">
+						<Item class="ModuleScript" referent="RBX227421AE881D4F8FBBF380CDA65CBA92">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Responsive: di HP & tablet semua jendela & tombol diperkecil mengikuti layar.
@@ -8583,7 +8606,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBXCE010CC1AE4E451D9C5E6FA06AA7C493">
+						<Item class="ModuleScript" referent="RBXFA20696D38A8455E9E3B70931C584DAB">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Theme: warna tema (gradient) untuk semua UI admin. Dipilih lewat ;panel > tab Tema.
@@ -8813,7 +8836,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBX20C01BF2FB2A4775A11B2E8F1E5EE4CD">
+						<Item class="ModuleScript" referent="RBX54B62BCB2A8C44679A00AD79B9EC9CC8">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Spectate: kamera menonton pemain lain (;spectate) + tombol Keluar di layar
@@ -9002,7 +9025,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ModuleScript" referent="RBXE3C9021FAA9C40DC9324C16E78C36691">
+						<Item class="ModuleScript" referent="RBXA4BA9301C5934FCBA47C3522D8DE42D1">
 							<Properties>
 								<Content name="LinkedSource"><null></null></Content>
 								<ProtectedString name="Source"><![CDATA[-- DylomAdmin | Client/Overhead: sembunyikan overhead (;hideoverhead) & ESP (;esp)
@@ -9277,7 +9300,7 @@ end
 							</Properties>
 						</Item>
 					</Item>
-					<Item class="Frame" referent="RBX9EA186F7B8C44243BD759D51CB2B8600">
+					<Item class="Frame" referent="RBX473234308F134E42B960C702A1EF7745">
 						<Properties>
 							<token name="Style">0</token>
 							<bool name="Active">true</bool>
@@ -9342,7 +9365,7 @@ end
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
-						<Item class="UIGradient" referent="RBX644DA9021CD94A1D9985D6F6F9B764F7">
+						<Item class="UIGradient" referent="RBX378EDB2D66B94530B18763276DF73ED5">
 							<Properties>
 								<ColorSequence name="Color">0 1 1 1 0 1 0.729412 0.690196 0.839216 0 </ColorSequence>
 								<bool name="Enabled">true</bool>
@@ -9364,7 +9387,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UICorner" referent="RBXB06C7C5EE5E143CEBA95959DEC1F0B3B">
+						<Item class="UICorner" referent="RBX2000A94953D240D59747BCDF2F1564AB">
 							<Properties>
 								<UDim name="BottomLeftRadius">
 									<S>0</S>
@@ -9391,7 +9414,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UIStroke" referent="RBX29AB981684634F1F9412526895D3E069">
+						<Item class="UIStroke" referent="RBX376263C145E24423B1337415E7F04D33">
 							<Properties>
 								<token name="ApplyStrokeMode">1</token>
 								<UDim name="BorderOffset">
@@ -9419,7 +9442,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UISizeConstraint" referent="RBX49D393EF419B4F538AA08C9A1484EA1C">
+						<Item class="UISizeConstraint" referent="RBX3C8D754970CE4D84924179A2E3CE5A12">
 							<Properties>
 								<Vector2 name="MaxSize">
 									<X>560</X>
@@ -9438,7 +9461,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="TextLabel" referent="RBX339D5CA4498B46E09A493DCD1C0E3D50">
+						<Item class="TextLabel" referent="RBX6A703652052E4F3FBEBFE14E5906233D">
 							<Properties>
 								<Font name="FontFace">
 									<Family><url>rbxasset://fonts/families/Michroma.json</url></Family>
@@ -9534,7 +9557,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="TextBox" referent="RBX3EC1627A926F43BAB8936F7530A03D39">
+						<Item class="TextBox" referent="RBXF6B51B93DCE54EF5AA5CD067E54B4EF1">
 							<Properties>
 								<bool name="ClearTextOnFocus">false</bool>
 								<Font name="FontFace">
@@ -9640,7 +9663,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="TextLabel" referent="RBXF2E363A350BE4ED6A08735C62979FE0D">
+						<Item class="TextLabel" referent="RBX30924CE2E24C45829FCD5E6DA630A1AF">
 							<Properties>
 								<Font name="FontFace">
 									<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -9735,7 +9758,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="UICorner" referent="RBX2CC9959A5EEA4826AB1BA784D4813606">
+							<Item class="UICorner" referent="RBX88B8EDF2790E48B38F7B9029813E788A">
 								<Properties>
 									<UDim name="BottomLeftRadius">
 										<S>0</S>
@@ -9762,7 +9785,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIStroke" referent="RBXB7DF58DF30274D238C8F437B0C8F8016">
+							<Item class="UIStroke" referent="RBX6EDF309AA43E4147BFBFC8FBFFF4132B">
 								<Properties>
 									<token name="ApplyStrokeMode">1</token>
 									<UDim name="BorderOffset">
@@ -9790,7 +9813,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIPadding" referent="RBX7EF6CF2E20B840809B844257D78916C8">
+							<Item class="UIPadding" referent="RBXAA413FD426AE43E6ABB812D9F9D36A01">
 								<Properties>
 									<UDim name="PaddingBottom">
 										<S>0</S>
@@ -9818,7 +9841,7 @@ end
 								</Properties>
 							</Item>
 						</Item>
-						<Item class="TextButton" referent="RBX7386614E07984A6889F758B0BD905807">
+						<Item class="TextButton" referent="RBXF9332EFAD2594339949AA80912CD475F">
 							<Properties>
 								<Font name="FontFace">
 									<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -9920,7 +9943,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="TextLabel" referent="RBXE12427B1A0FC4773AE5D649F4F9AAB9E">
+						<Item class="TextLabel" referent="RBX02B251FD44BC42A48778406D0D27B5FC">
 							<Properties>
 								<Font name="FontFace">
 									<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -10016,7 +10039,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="Frame" referent="RBX4CB2194B8BD14F69B719D3D3F83AA4C1">
+						<Item class="Frame" referent="RBX26F5AD054FEF453688C6C21D4D64F0A9">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">false</bool>
@@ -10081,7 +10104,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="UICorner" referent="RBXDAB743C61059455EB0A967F8347191D5">
+							<Item class="UICorner" referent="RBX90D99BEC1DB044329DDFFD51BB1AFC6F">
 								<Properties>
 									<UDim name="BottomLeftRadius">
 										<S>0</S>
@@ -10108,7 +10131,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIStroke" referent="RBX2C07B6F9275B4539B8A40FD30D375B9A">
+							<Item class="UIStroke" referent="RBXB334C36E6FE649C487A45682A723D9FC">
 								<Properties>
 									<token name="ApplyStrokeMode">1</token>
 									<UDim name="BorderOffset">
@@ -10136,7 +10159,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIPadding" referent="RBX18E4069420F94488B80ACEDDE2EB81CA">
+							<Item class="UIPadding" referent="RBXB7429F95B4184E9E92CB9617745B9F5B">
 								<Properties>
 									<UDim name="PaddingBottom">
 										<S>0</S>
@@ -10163,7 +10186,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIListLayout" referent="RBXAB2FC6C775B44A5EB8AE1FB8B3B93732">
+							<Item class="UIListLayout" referent="RBXB98C6AC11A90482DABB081B0D331533F">
 								<Properties>
 									<token name="HorizontalFlex">0</token>
 									<token name="ItemLineAlignment">0</token>
@@ -10188,7 +10211,7 @@ end
 							</Item>
 						</Item>
 					</Item>
-					<Item class="TextButton" referent="RBX40B7BA52B0874F47B5AA58620E172C8A">
+					<Item class="TextButton" referent="RBXFF1EC96E6FC847188282EC85E7A3DDBC">
 						<Properties>
 							<Font name="FontFace">
 								<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -10289,7 +10312,7 @@ end
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
-						<Item class="UICorner" referent="RBX851BBCB790454C89B66B9D631F6E3739">
+						<Item class="UICorner" referent="RBX03759CD6125241E5B9F5E629ED01E8E4">
 							<Properties>
 								<UDim name="BottomLeftRadius">
 									<S>0</S>
@@ -10316,7 +10339,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UIStroke" referent="RBX118221EC254046299AACF2C124CFEDA5">
+						<Item class="UIStroke" referent="RBX9B796EF6F06D45F195A3C03449667C40">
 							<Properties>
 								<token name="ApplyStrokeMode">1</token>
 								<UDim name="BorderOffset">
@@ -10345,7 +10368,7 @@ end
 							</Properties>
 						</Item>
 					</Item>
-					<Item class="Frame" referent="RBXBA4ACD94551C4CF499ECEC1753A410EA">
+					<Item class="Frame" referent="RBX2C01E505CE2B4107A4181584C137E0AD">
 						<Properties>
 							<token name="Style">0</token>
 							<bool name="Active">false</bool>
@@ -10410,7 +10433,7 @@ end
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
-						<Item class="UIListLayout" referent="RBX5AE7A9443F0C43339BBB94401ABD62FC">
+						<Item class="UIListLayout" referent="RBX6F7CB1A9CD4B4DBFB8660DCBCDE8F577">
 							<Properties>
 								<token name="HorizontalFlex">0</token>
 								<token name="ItemLineAlignment">0</token>
@@ -10434,7 +10457,7 @@ end
 							</Properties>
 						</Item>
 					</Item>
-					<Item class="Frame" referent="RBX37E84235D4914575B7824B1273C280A1">
+					<Item class="Frame" referent="RBX16D7288DCBB449DCA8343FBDAA73C993">
 						<Properties>
 							<token name="Style">0</token>
 							<bool name="Active">false</bool>
@@ -10499,7 +10522,7 @@ end
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
-						<Item class="UIGradient" referent="RBXF80E2CA1E2A644C48F49301BDB69E573">
+						<Item class="UIGradient" referent="RBXFCEAFDD3D51F43F18D29D72713F177EF">
 							<Properties>
 								<ColorSequence name="Color">0 1 1 1 0 1 0.729412 0.690196 0.839216 0 </ColorSequence>
 								<bool name="Enabled">true</bool>
@@ -10521,7 +10544,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UICorner" referent="RBX079DBC9D9FAD4C9AB7897B79D952BD3B">
+						<Item class="UICorner" referent="RBX3AA2461379BD45F7BEB5E09D1779F565">
 							<Properties>
 								<UDim name="BottomLeftRadius">
 									<S>0</S>
@@ -10548,7 +10571,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UIStroke" referent="RBX91F22BC3790E449D93778836A35F76E0">
+						<Item class="UIStroke" referent="RBXB1691844E03C48C09DAD3034E4B7D6FA">
 							<Properties>
 								<token name="ApplyStrokeMode">1</token>
 								<UDim name="BorderOffset">
@@ -10576,7 +10599,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UISizeConstraint" referent="RBX02F9C6D92B51460098F67ECD5ADDB5E3">
+						<Item class="UISizeConstraint" referent="RBXF84A068F762B409C9B878D6320B6BE53">
 							<Properties>
 								<Vector2 name="MaxSize">
 									<X>560</X>
@@ -10595,7 +10618,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UIPadding" referent="RBX90441D4CC8C84D7B9DEFE62EE5EB966B">
+						<Item class="UIPadding" referent="RBX602B30DBB81B492C9E4FC78A5FBDD2F7">
 							<Properties>
 								<UDim name="PaddingBottom">
 									<S>0</S>
@@ -10622,7 +10645,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UIListLayout" referent="RBX772A0AE420014595B7853FAF8C29C00B">
+						<Item class="UIListLayout" referent="RBX117ACB02FF1E47D3A087D3311138AB78">
 							<Properties>
 								<token name="HorizontalFlex">0</token>
 								<token name="ItemLineAlignment">0</token>
@@ -10645,7 +10668,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="TextLabel" referent="RBX8E11BF90F4234845880BA270C7DB0C7C">
+						<Item class="TextLabel" referent="RBX054F608DE10245AF82E1EF5226A66CE3">
 							<Properties>
 								<Font name="FontFace">
 									<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -10741,7 +10764,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="TextLabel" referent="RBX324BF119ED0C47A69708A384FA65D2C6">
+						<Item class="TextLabel" referent="RBXBDACA0A36E5F428BB0C6226DBA3658D9">
 							<Properties>
 								<Font name="FontFace">
 									<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -10838,7 +10861,7 @@ end
 							</Properties>
 						</Item>
 					</Item>
-					<Item class="Frame" referent="RBXFA26AC95A95F486D89796E80E24B5ED2">
+					<Item class="Frame" referent="RBX208B2D1AA94B423ABF57D605D53613AF">
 						<Properties>
 							<token name="Style">0</token>
 							<bool name="Active">false</bool>
@@ -10903,7 +10926,7 @@ end
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
-						<Item class="UIGradient" referent="RBX9B87C92292BD49DAA8A12C271480818A">
+						<Item class="UIGradient" referent="RBXA9660A38DE914B428BEBB9CE696B6C5F">
 							<Properties>
 								<ColorSequence name="Color">0 1 1 1 0 1 0.729412 0.690196 0.839216 0 </ColorSequence>
 								<bool name="Enabled">true</bool>
@@ -10925,7 +10948,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UICorner" referent="RBX8ADE0FAB53E54AA588C4174680E107EB">
+						<Item class="UICorner" referent="RBXD39FB461A43A45CC814F6FEA5C16482A">
 							<Properties>
 								<UDim name="BottomLeftRadius">
 									<S>0</S>
@@ -10952,7 +10975,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UIStroke" referent="RBX230B3D26D7A246A8AC53069F6130C81C">
+						<Item class="UIStroke" referent="RBXD5899932809C4F2FB1B952C70EE50030">
 							<Properties>
 								<token name="ApplyStrokeMode">1</token>
 								<UDim name="BorderOffset">
@@ -10980,7 +11003,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UISizeConstraint" referent="RBXAF013210587A4518BC2D59ACC13BB474">
+						<Item class="UISizeConstraint" referent="RBX6D800204DAEF478DBA4BC4B1F4A85E56">
 							<Properties>
 								<Vector2 name="MaxSize">
 									<X>480</X>
@@ -10999,7 +11022,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="Frame" referent="RBXA7F833B2B1224BCAB6CA0B54DD37D595">
+						<Item class="Frame" referent="RBXC433BF682C83435AA0BD65152A46DCE2">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">false</bool>
@@ -11064,7 +11087,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="TextLabel" referent="RBX7B459568A63D4D089C94B9EC260B39E9">
+							<Item class="TextLabel" referent="RBX79421B96C68742DFA5D5E6584136E69E">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Michroma.json</url></Family>
@@ -11160,7 +11183,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="TextButton" referent="RBX6CA692C6CF3D47AC8C040D86E010C67E">
+							<Item class="TextButton" referent="RBX41D7BA07877D4722B2A7E77A24E72A52">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -11261,7 +11284,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UICorner" referent="RBXAAAD3A9ACDFB415B8256C9C24C7C7305">
+								<Item class="UICorner" referent="RBX1DF2D5859EB34318BC2689A50B78C483">
 									<Properties>
 										<UDim name="BottomLeftRadius">
 											<S>0</S>
@@ -11288,7 +11311,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="UIStroke" referent="RBX5D3CE07628D54AB4AA0D13C2DFDDA539">
+								<Item class="UIStroke" referent="RBX1CEE255C4BB34FEEAF722FFC28F40782">
 									<Properties>
 										<token name="ApplyStrokeMode">1</token>
 										<UDim name="BorderOffset">
@@ -11317,7 +11340,7 @@ end
 									</Properties>
 								</Item>
 							</Item>
-							<Item class="Frame" referent="RBXCAA6089A35D545218047F1CA86DC2322">
+							<Item class="Frame" referent="RBX28715F13411D4DD2A776E00A765C94B8">
 								<Properties>
 									<token name="Style">0</token>
 									<bool name="Active">false</bool>
@@ -11382,7 +11405,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UIGradient" referent="RBX6F290837877F41A284ABE4659C1CB66E">
+								<Item class="UIGradient" referent="RBXD56C3C6C2F844F70ACE6A3F627261321">
 									<Properties>
 										<ColorSequence name="Color">0 1 1 1 0 1 1 1 1 0 </ColorSequence>
 										<bool name="Enabled">true</bool>
@@ -11406,7 +11429,7 @@ end
 								</Item>
 							</Item>
 						</Item>
-						<Item class="TextBox" referent="RBXFF60706B8B61428B8FADDDCAB218032A">
+						<Item class="TextBox" referent="RBXD6365D0BF1CE4009A906A23B2A93B086">
 							<Properties>
 								<bool name="ClearTextOnFocus">false</bool>
 								<Font name="FontFace">
@@ -11511,7 +11534,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="UICorner" referent="RBX2F6DFA15B0AA406482F10CF9C0DE2D51">
+							<Item class="UICorner" referent="RBXD482A6128D314337A5D444334FBA3465">
 								<Properties>
 									<UDim name="BottomLeftRadius">
 										<S>0</S>
@@ -11538,7 +11561,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIStroke" referent="RBX6B59EC0EEF8F4CBAA58B99C6A752E584">
+							<Item class="UIStroke" referent="RBX88267A646B15481C86E4159BA723CA5F">
 								<Properties>
 									<token name="ApplyStrokeMode">1</token>
 									<UDim name="BorderOffset">
@@ -11566,7 +11589,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIPadding" referent="RBX606051A9251B4CA8B86DE843ACB27E1B">
+							<Item class="UIPadding" referent="RBXE4F5F35583A44E72B56D3937D24E56E2">
 								<Properties>
 									<UDim name="PaddingBottom">
 										<S>0</S>
@@ -11594,7 +11617,7 @@ end
 								</Properties>
 							</Item>
 						</Item>
-						<Item class="ScrollingFrame" referent="RBX9ADDF530769C49BEA1F12FB9D9E6631B">
+						<Item class="ScrollingFrame" referent="RBX7112E37D3FD6411480A6FC1351540949">
 							<Properties>
 								<token name="AutomaticCanvasSize">2</token>
 								<Content name="BottomImageContent">
@@ -11691,7 +11714,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="UIListLayout" referent="RBXDAE8D4821CDF46338BF9042EF36058A6">
+							<Item class="UIListLayout" referent="RBX05B24D8EA37140F5B78E45D199659704">
 								<Properties>
 									<token name="HorizontalFlex">0</token>
 									<token name="ItemLineAlignment">0</token>
@@ -11714,7 +11737,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIPadding" referent="RBX8B7216FFD951421DB7F40D57D07BDD29">
+							<Item class="UIPadding" referent="RBX4D359F4EEBCF40F5AB764927FFD19774">
 								<Properties>
 									<UDim name="PaddingBottom">
 										<S>0</S>
@@ -11743,7 +11766,7 @@ end
 							</Item>
 						</Item>
 					</Item>
-					<Item class="Folder" referent="RBX313D9937ADD34E50BC28C6B339FCD26E">
+					<Item class="Folder" referent="RBXA46BF0EC0966434E9E86F4516539FC3F">
 						<Properties>
 							<Content name="ExplorerIconContent">
 								<null></null>
@@ -11761,7 +11784,7 @@ end
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
-						<Item class="Frame" referent="RBXEA8057F865C44E1BA07F74E4E5D2B345">
+						<Item class="Frame" referent="RBXC0B0C8BC1CA6473CB1F3681CB764C33A">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">false</bool>
@@ -11826,7 +11849,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="UICorner" referent="RBX152876F62A3C420BAB5672228D64A9B5">
+							<Item class="UICorner" referent="RBX6A90F167B6144E6597B35CEDE25C077C">
 								<Properties>
 									<UDim name="BottomLeftRadius">
 										<S>0</S>
@@ -11853,7 +11876,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIStroke" referent="RBX8621575ADB5747AFA517C2463C34A39F">
+							<Item class="UIStroke" referent="RBX16F70DB811AE4FE8BDF4B5C65C5B77B0">
 								<Properties>
 									<token name="ApplyStrokeMode">1</token>
 									<UDim name="BorderOffset">
@@ -11881,7 +11904,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIScale" referent="RBXFE132E189B8A401EA71EC98D150B5F51">
+							<Item class="UIScale" referent="RBX99F43ACCE1D34EBC9AA79CC2E27E3F99">
 								<Properties>
 									<float name="Scale">1</float>
 									<BinaryString name="AttributesSerialize"></BinaryString>
@@ -11893,7 +11916,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIPadding" referent="RBX3D0C50F3231040019AC07525F7DDE971">
+							<Item class="UIPadding" referent="RBX2B8495E847074145982A4B02BD86149E">
 								<Properties>
 									<UDim name="PaddingBottom">
 										<S>0</S>
@@ -11920,7 +11943,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="TextLabel" referent="RBX4AE11BA200BB4790A85185E9695DE908">
+							<Item class="TextLabel" referent="RBX60228431DD224D36894B7DAF1455DE40">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -12016,7 +12039,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="TextLabel" referent="RBX17E8C3FAFFC843EDB7438F77F505A53B">
+							<Item class="TextLabel" referent="RBXFE217E1BE1EC46DCA3035A7FEDFABAA5">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -12113,7 +12136,7 @@ end
 								</Properties>
 							</Item>
 						</Item>
-						<Item class="Frame" referent="RBX86FF1403FAF24EAE829E39583F8DC8B1">
+						<Item class="Frame" referent="RBXE04269C1B7554014956269550729B019">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">false</bool>
@@ -12178,7 +12201,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="UIGradient" referent="RBXFD37226294C24A799FA8585D1E6F76A9">
+							<Item class="UIGradient" referent="RBX103A3C845ED34583A3E71CA1E257CA84">
 								<Properties>
 									<ColorSequence name="Color">0 1 1 1 0 1 0.729412 0.690196 0.839216 0 </ColorSequence>
 									<bool name="Enabled">true</bool>
@@ -12200,7 +12223,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UICorner" referent="RBX3DC5C0698A014EF59122A058D0CD4C74">
+							<Item class="UICorner" referent="RBX4225E0E41A9345399B999450B09106DD">
 								<Properties>
 									<UDim name="BottomLeftRadius">
 										<S>0</S>
@@ -12227,7 +12250,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIStroke" referent="RBXE3F968D090DC45D7A49467C4EEAE04D6">
+							<Item class="UIStroke" referent="RBX6BC9F4BE87CB4A63A2BE6ED18C0812EC">
 								<Properties>
 									<token name="ApplyStrokeMode">1</token>
 									<UDim name="BorderOffset">
@@ -12255,7 +12278,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIPadding" referent="RBX1FB5DA80998946E18349CBFA23538D52">
+							<Item class="UIPadding" referent="RBX302C126F6E66486791CC01E0122D26D4">
 								<Properties>
 									<UDim name="PaddingBottom">
 										<S>0</S>
@@ -12282,7 +12305,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="TextLabel" referent="RBXCF5B17E2CDB2496E8E8134AEB8E4AE05">
+							<Item class="TextLabel" referent="RBX91756FB5BE0645B39EDC277DA01B1483">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -12378,7 +12401,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="TextLabel" referent="RBX5E91A806237245478764E11E6BC342D2">
+							<Item class="TextLabel" referent="RBXD4AB1481B38E472EAF8A5781590E2C91">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -12473,7 +12496,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UICorner" referent="RBX69C1B608C9FA42319E18D0FD23D98F7E">
+								<Item class="UICorner" referent="RBX2681C466A70746CCAFDE5BAC4D517BB8">
 									<Properties>
 										<UDim name="BottomLeftRadius">
 											<S>0</S>
@@ -12501,7 +12524,7 @@ end
 									</Properties>
 								</Item>
 							</Item>
-							<Item class="TextLabel" referent="RBX38F7A9BC3E7342CC967158E62D2D40D9">
+							<Item class="TextLabel" referent="RBX6C684B661FE744D3A942CCF75EB8A310">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -12598,7 +12621,7 @@ end
 								</Properties>
 							</Item>
 						</Item>
-						<Item class="Frame" referent="RBXD111AC125FDF4E0BB46EB7B91BAF653D">
+						<Item class="Frame" referent="RBX42FAF657047D44B1B21AB673157B58BE">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">false</bool>
@@ -12663,7 +12686,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="UICorner" referent="RBXBB8E0E624A584D088955CAC2A6752667">
+							<Item class="UICorner" referent="RBX2222D9F3C7C940BA93C2C6566137A9FA">
 								<Properties>
 									<UDim name="BottomLeftRadius">
 										<S>0</S>
@@ -12690,7 +12713,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIStroke" referent="RBX06961127E2154A22900DA4CF620E6E78">
+							<Item class="UIStroke" referent="RBX54CF765C23194BCBB63ACC337F04E530">
 								<Properties>
 									<token name="ApplyStrokeMode">1</token>
 									<UDim name="BorderOffset">
@@ -12718,7 +12741,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIPadding" referent="RBX9E570538717A40718BBE2176B1814644">
+							<Item class="UIPadding" referent="RBXF038EC9379414F5B9A7ABAD8992C99A4">
 								<Properties>
 									<UDim name="PaddingBottom">
 										<S>0</S>
@@ -12745,7 +12768,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIListLayout" referent="RBXF08A48F1536D4E6B8AF5949B0763D8C3">
+							<Item class="UIListLayout" referent="RBXE66FB6FA7E1B4AF8ADB17F30B66EBC9B">
 								<Properties>
 									<token name="HorizontalFlex">0</token>
 									<token name="ItemLineAlignment">0</token>
@@ -12768,7 +12791,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="Frame" referent="RBX5DE38CF697434664A6BB61EF57983F50">
+							<Item class="Frame" referent="RBX2B88CCFBE2724CC08C152F18F0C296AC">
 								<Properties>
 									<token name="Style">0</token>
 									<bool name="Active">false</bool>
@@ -12833,7 +12856,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="TextLabel" referent="RBX818196AADC2F4C51B4E0E3B1AC427DA2">
+								<Item class="TextLabel" referent="RBX0B001CAC108D4892890F6F4F366142EF">
 									<Properties>
 										<Font name="FontFace">
 											<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -12929,7 +12952,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="TextLabel" referent="RBXED54E2705EFA435DA00622BF0EEE0D39">
+								<Item class="TextLabel" referent="RBX9190B1FE19BE4D928C781851D44BEB74">
 									<Properties>
 										<Font name="FontFace">
 											<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -13026,7 +13049,7 @@ end
 									</Properties>
 								</Item>
 							</Item>
-							<Item class="TextLabel" referent="RBX9663437F95FB445694D9C2A81781FEA6">
+							<Item class="TextLabel" referent="RBXA18B7A6F98B0444B8D744016A47DE9D9">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -13122,7 +13145,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="Frame" referent="RBX9CF249CE32F64648AEBFA57F7CEBEA6C">
+							<Item class="Frame" referent="RBX0C6702DE6ABE4FC79DA54D2E2F70853F">
 								<Properties>
 									<token name="Style">0</token>
 									<bool name="Active">false</bool>
@@ -13187,7 +13210,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UIListLayout" referent="RBX2AA564E847C446578A7B57920C18AAA3">
+								<Item class="UIListLayout" referent="RBX7242F6B1B5DF453BA323A76DCC0A553A">
 									<Properties>
 										<token name="HorizontalFlex">0</token>
 										<token name="ItemLineAlignment">0</token>
@@ -13212,7 +13235,7 @@ end
 								</Item>
 							</Item>
 						</Item>
-						<Item class="TextButton" referent="RBX4854331CAA8B4009BF258D5C7D515E4E">
+						<Item class="TextButton" referent="RBX37362D75F652470296D6EC5789CFDAFC">
 							<Properties>
 								<Font name="FontFace">
 									<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -13313,7 +13336,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="UICorner" referent="RBX452792520F154EF8A27DAEB0B5FCD1F8">
+							<Item class="UICorner" referent="RBXDCC7FC64D24A4CCDA9F7085CA9776D68">
 								<Properties>
 									<UDim name="BottomLeftRadius">
 										<S>0</S>
@@ -13340,7 +13363,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIPadding" referent="RBXE6CE7F152E3E4C9C80E1AB50CEC0D1A4">
+							<Item class="UIPadding" referent="RBX6D5628FE5EFF48FA8D083F8B7BD4D09C">
 								<Properties>
 									<UDim name="PaddingBottom">
 										<S>0</S>
@@ -13367,7 +13390,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="TextLabel" referent="RBXAD0DD610FA0B48C398FA4AA18061692A">
+							<Item class="TextLabel" referent="RBXC96E2844C7704C5FB088B45ECD09FE11">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -13464,7 +13487,7 @@ end
 								</Properties>
 							</Item>
 						</Item>
-						<Item class="Frame" referent="RBX832B4FEDB30F42F2ADB4295847C90DF5">
+						<Item class="Frame" referent="RBXECFBA2872F234CD8BDFC626CA40F70FF">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">true</bool>
@@ -13529,7 +13552,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="UISizeConstraint" referent="RBX7F7886F048D94434967D386427A5413F">
+							<Item class="UISizeConstraint" referent="RBX1506232566A744D0BFE38D04A9748609">
 								<Properties>
 									<Vector2 name="MaxSize">
 										<X>400</X>
@@ -13548,7 +13571,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UICorner" referent="RBX2467F541E32D42BFA0EE00562D61A673">
+							<Item class="UICorner" referent="RBX0B9A9A6809254A1FAC9B6129D6755023">
 								<Properties>
 									<UDim name="BottomLeftRadius">
 										<S>0</S>
@@ -13575,7 +13598,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIStroke" referent="RBX97869671508F4AC1A9CC185957926549">
+							<Item class="UIStroke" referent="RBX1D89D51EABBD48BE9CA0C0D30FE3A2A8">
 								<Properties>
 									<token name="ApplyStrokeMode">1</token>
 									<UDim name="BorderOffset">
@@ -13603,7 +13626,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="UIGradient" referent="RBXB30B0058E0934FA7930D4EB883451A3E">
+							<Item class="UIGradient" referent="RBX9E6372662B6F4B6D920D7ABBA2AC8168">
 								<Properties>
 									<ColorSequence name="Color">0 1 1 1 0 1 0.729412 0.690196 0.839216 0 </ColorSequence>
 									<bool name="Enabled">true</bool>
@@ -13625,7 +13648,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="Frame" referent="RBX736D9F8B8CF54C4DA5DF1E09C589E36B">
+							<Item class="Frame" referent="RBX71ACA55B0B534B98AE5377DF15FB4F46">
 								<Properties>
 									<token name="Style">0</token>
 									<bool name="Active">false</bool>
@@ -13690,7 +13713,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="TextLabel" referent="RBX1565B46833364BC797AF4A906C29BC7B">
+								<Item class="TextLabel" referent="RBXDAEFB382054D411DB6203332D676C97E">
 									<Properties>
 										<Font name="FontFace">
 											<Family><url>rbxasset://fonts/families/Michroma.json</url></Family>
@@ -13787,7 +13810,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="TextButton" referent="RBXDDD276CAC5F346C39078B9ABAD78B421">
+								<Item class="TextButton" referent="RBXEBF8A93165C844A7BBF4FD24D27FE3A6">
 									<Properties>
 										<Font name="FontFace">
 											<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -13888,7 +13911,7 @@ end
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
-									<Item class="UICorner" referent="RBX54C57713E203481683AC1770937FC49F">
+									<Item class="UICorner" referent="RBX16A52F86B68D4A778F0033484037D71A">
 										<Properties>
 											<UDim name="BottomLeftRadius">
 												<S>0</S>
@@ -13915,7 +13938,7 @@ end
 											<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										</Properties>
 									</Item>
-									<Item class="UIStroke" referent="RBX357777F084304740B23A0461F729F570">
+									<Item class="UIStroke" referent="RBX6449E17B67B14234BBC2F2A3CD1478A6">
 										<Properties>
 											<token name="ApplyStrokeMode">1</token>
 											<UDim name="BorderOffset">
@@ -13944,7 +13967,7 @@ end
 										</Properties>
 									</Item>
 								</Item>
-								<Item class="Frame" referent="RBXFF513E418D1C47F088D1BA4939C0B349">
+								<Item class="Frame" referent="RBX4772265DBB9D43258B9DB413EAAA4937">
 									<Properties>
 										<token name="Style">0</token>
 										<bool name="Active">false</bool>
@@ -14011,7 +14034,7 @@ end
 									</Properties>
 								</Item>
 							</Item>
-							<Item class="TextLabel" referent="RBX587841C7A4B64C3EA1376852923DF10B">
+							<Item class="TextLabel" referent="RBX1027E57158AC4CE483F9F10040A464BC">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -14107,7 +14130,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="ScrollingFrame" referent="RBX56A79354117B4FCB81C5B930133114EC">
+							<Item class="ScrollingFrame" referent="RBX72C7568F1B4C4B088D580A4867EEFE1A">
 								<Properties>
 									<token name="AutomaticCanvasSize">2</token>
 									<Content name="BottomImageContent">
@@ -14204,7 +14227,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UICorner" referent="RBX6FFC5AFBA51B41F6A90F90B237EA5909">
+								<Item class="UICorner" referent="RBX933DAB8362EF4519ADCC91DB143969BC">
 									<Properties>
 										<UDim name="BottomLeftRadius">
 											<S>0</S>
@@ -14231,7 +14254,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="UIStroke" referent="RBX2CE9B74570AE4857B60B3F76728BE8AD">
+								<Item class="UIStroke" referent="RBX23A7BACF6FEC46E29B08956C74522B86">
 									<Properties>
 										<token name="ApplyStrokeMode">1</token>
 										<UDim name="BorderOffset">
@@ -14259,7 +14282,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="UIPadding" referent="RBX264EDA3657034891BF2F889F063004EC">
+								<Item class="UIPadding" referent="RBXC6245877262E471FB8D0FE6AFC0DF7D2">
 									<Properties>
 										<UDim name="PaddingBottom">
 											<S>0</S>
@@ -14286,7 +14309,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="TextLabel" referent="RBXD786D824B91D487DBF55E55C9B45D302">
+								<Item class="TextLabel" referent="RBX636A7789B6C8436C8FAD1ED05D4C902D">
 									<Properties>
 										<Font name="FontFace">
 											<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -14383,7 +14406,7 @@ end
 									</Properties>
 								</Item>
 							</Item>
-							<Item class="TextButton" referent="RBXFB08D16597524FCEA631AA06272C0ABD">
+							<Item class="TextButton" referent="RBX9138686E419C4AC2BBF9E584426EB3FC">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -14484,7 +14507,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UICorner" referent="RBXC573D6FD43EC4A58BBD44B14CB503F19">
+								<Item class="UICorner" referent="RBX533E31EC14BE4DACA43ECC073B3AD6F5">
 									<Properties>
 										<UDim name="BottomLeftRadius">
 											<S>0</S>
@@ -14514,7 +14537,7 @@ end
 							</Item>
 						</Item>
 					</Item>
-					<Item class="Frame" referent="RBXED78C0780FE240008F67EFBDAB689924">
+					<Item class="Frame" referent="RBX2CE893A4AE7F4F91957BDA979B2E7709">
 						<Properties>
 							<token name="Style">0</token>
 							<bool name="Active">true</bool>
@@ -14579,7 +14602,7 @@ end
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
-						<Item class="UICorner" referent="RBX9C5E941312844A85B83BC8601119FE5B">
+						<Item class="UICorner" referent="RBX0C1C5D7011E54D938038F3C4720426A3">
 							<Properties>
 								<UDim name="BottomLeftRadius">
 									<S>0</S>
@@ -14606,7 +14629,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UIStroke" referent="RBX02BF3489E96845CFACFAED6657B65774">
+						<Item class="UIStroke" referent="RBX2295EE2569884BF583A256A4A88761DB">
 							<Properties>
 								<token name="ApplyStrokeMode">1</token>
 								<UDim name="BorderOffset">
@@ -14634,7 +14657,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UIGradient" referent="RBXF79CDA7CDDE042CD99C9D0FDD71F5487">
+						<Item class="UIGradient" referent="RBXD55A5CB0CC73442B91EBF5993BDA2590">
 							<Properties>
 								<ColorSequence name="Color">0 1 1 1 0 1 0.729412 0.690196 0.839216 0 </ColorSequence>
 								<bool name="Enabled">true</bool>
@@ -14656,7 +14679,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="Frame" referent="RBX741716218C634BD4BA20335F4AF659EE">
+						<Item class="Frame" referent="RBXBE259D367D4A4DBC8F5122294C196987">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">false</bool>
@@ -14721,7 +14744,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="TextLabel" referent="RBX23DB1D5CE9E94D6D86A1E495D0A23732">
+							<Item class="TextLabel" referent="RBX4D7D6C6FE02941EA885A991E804636E2">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Michroma.json</url></Family>
@@ -14818,7 +14841,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="TextButton" referent="RBXB0D8136B46BE4BB1A09A6C805C0582AF">
+							<Item class="TextButton" referent="RBX165445D85BC84F4DA74E353B8B3F4CC1">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -14919,7 +14942,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UICorner" referent="RBXF76CBCA72D3A4AEC89DC0FC4FD6E3C94">
+								<Item class="UICorner" referent="RBX7398866E16A84E60863499F71CB06657">
 									<Properties>
 										<UDim name="BottomLeftRadius">
 											<S>0</S>
@@ -14947,7 +14970,7 @@ end
 									</Properties>
 								</Item>
 							</Item>
-							<Item class="Frame" referent="RBX569B97296B194A1C8F8F598ADB3E0F4A">
+							<Item class="Frame" referent="RBX8F597B7FD4EA430DB499C9C755D2A8A6">
 								<Properties>
 									<token name="Style">0</token>
 									<bool name="Active">false</bool>
@@ -15014,7 +15037,7 @@ end
 								</Properties>
 							</Item>
 						</Item>
-						<Item class="Frame" referent="RBXD1F62E0AB3D34658AFCAD8B7046C37E7">
+						<Item class="Frame" referent="RBX09FF60B5B5274643A229E4D7B2A15F3F">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">false</bool>
@@ -15079,7 +15102,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="TextLabel" referent="RBXCE4474FF4DC74964A8164A1E0A536A07">
+							<Item class="TextLabel" referent="RBX5E6CCB781D0C4F76AD28F437808FC3DE">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -15175,7 +15198,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="TextLabel" referent="RBX0B4C80A59EAD49D881CD0D3EB01C6C7B">
+							<Item class="TextLabel" referent="RBXAE5D48DE313347A8BF71263043EA4536">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -15272,7 +15295,7 @@ end
 								</Properties>
 							</Item>
 						</Item>
-						<Item class="Frame" referent="RBX23B5F19533294910890F692416757374">
+						<Item class="Frame" referent="RBX85A2B19659BF4A9FB8376259C7E176C5">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">false</bool>
@@ -15337,7 +15360,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="TextLabel" referent="RBX9AC735AACF0E4892AEBD9CD96726B794">
+							<Item class="TextLabel" referent="RBX6FBB64DEE76F44BDA76A0285C3CE324F">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -15433,7 +15456,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="TextLabel" referent="RBX81D809B5A62A4A1AA19DF06DBB2E8B0A">
+							<Item class="TextLabel" referent="RBX8F5042F87634452AB66F8B0E02A36AD1">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -15530,7 +15553,7 @@ end
 								</Properties>
 							</Item>
 						</Item>
-						<Item class="Frame" referent="RBXFDABEE1551954FBABC4FAB480CF63C10">
+						<Item class="Frame" referent="RBX2DBD8455617449B7ABD6981150992D52">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">false</bool>
@@ -15595,7 +15618,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="TextLabel" referent="RBXD25FACE136724C3E83B1BBF840D6708C">
+							<Item class="TextLabel" referent="RBX076B287509704A949A5496D4BB039E68">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -15691,7 +15714,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="TextLabel" referent="RBX3F4BFCB98ECB47ACBB8841BEFE80E4BA">
+							<Item class="TextLabel" referent="RBX863FCCCFA98A48C5884D9E8AB87CE647">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -15789,7 +15812,7 @@ end
 							</Item>
 						</Item>
 					</Item>
-					<Item class="Frame" referent="RBXECC8ED48E5BD410B9320EF313260ACA4">
+					<Item class="Frame" referent="RBXEE6A9917BC844AD09A783DFA4ECE7786">
 						<Properties>
 							<token name="Style">0</token>
 							<bool name="Active">true</bool>
@@ -15854,7 +15877,7 @@ end
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
-						<Item class="UISizeConstraint" referent="RBX16C3CDADB87540E787063DBA05A5E7C7">
+						<Item class="UISizeConstraint" referent="RBXE25FEAB4A240427D8319C7F45D9B5CFD">
 							<Properties>
 								<Vector2 name="MaxSize">
 									<X>640</X>
@@ -15873,7 +15896,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UICorner" referent="RBX921B57F8F91947F5AB506D8241D49FE3">
+						<Item class="UICorner" referent="RBX800599790E5446EDB3ADF1046D10758E">
 							<Properties>
 								<UDim name="BottomLeftRadius">
 									<S>0</S>
@@ -15900,7 +15923,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UIStroke" referent="RBX25E62BEBE9044C1DB30E108AE77AB89D">
+						<Item class="UIStroke" referent="RBXFFA070A652BD4D91A7BD30A4ABBAFCD7">
 							<Properties>
 								<token name="ApplyStrokeMode">1</token>
 								<UDim name="BorderOffset">
@@ -15928,7 +15951,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="UIGradient" referent="RBXB0A5D9A7775F4D13BFF0BEB35F3A4F2A">
+						<Item class="UIGradient" referent="RBX08B47BEBAF8D446E87BA043DC6039F68">
 							<Properties>
 								<ColorSequence name="Color">0 1 1 1 0 1 0.729412 0.690196 0.839216 0 </ColorSequence>
 								<bool name="Enabled">true</bool>
@@ -15950,7 +15973,7 @@ end
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="Frame" referent="RBX9183C775F4624FEC95B90B3E9E26A88A">
+						<Item class="Frame" referent="RBX1C5E976B4254466B99573EAF3E07D94C">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">false</bool>
@@ -16015,7 +16038,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="TextLabel" referent="RBX5F774213D2934392830ED8BD1496580F">
+							<Item class="TextLabel" referent="RBX23EEB3B3766E4386BB2DF8EE1A35B4A6">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Michroma.json</url></Family>
@@ -16112,7 +16135,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="TextButton" referent="RBX6B4D61D1DEB94A8180224811DE165195">
+							<Item class="TextButton" referent="RBX86C48B653179426992D50CC7E89157E2">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -16213,7 +16236,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UICorner" referent="RBXB54EFA02E2F44EBC892409B2BB7C202F">
+								<Item class="UICorner" referent="RBX2C04F7335AEA46319714AE5BD7E933A4">
 									<Properties>
 										<UDim name="BottomLeftRadius">
 											<S>0</S>
@@ -16240,7 +16263,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="UIStroke" referent="RBX066F9D213CE94C8DB2AC2E1FD1036A9A">
+								<Item class="UIStroke" referent="RBX2B0C890BE34E42489F991F25B0B1B6B2">
 									<Properties>
 										<token name="ApplyStrokeMode">1</token>
 										<UDim name="BorderOffset">
@@ -16269,7 +16292,7 @@ end
 									</Properties>
 								</Item>
 							</Item>
-							<Item class="Frame" referent="RBXA4687B37737D467A9EDB9D220E1AFD00">
+							<Item class="Frame" referent="RBXA55B7DF284B74B64AFEA067AA4CB1009">
 								<Properties>
 									<token name="Style">0</token>
 									<bool name="Active">false</bool>
@@ -16336,7 +16359,7 @@ end
 								</Properties>
 							</Item>
 						</Item>
-						<Item class="Frame" referent="RBXD689DCE0F67D4FA58129319698311661">
+						<Item class="Frame" referent="RBXFE467931E9AE4794A461D86A7F4A4C1C">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">false</bool>
@@ -16401,7 +16424,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="UIListLayout" referent="RBXF23E78FB848D408CB07BFB619F0DE283">
+							<Item class="UIListLayout" referent="RBXCD3E005C3927493C8724152411642777">
 								<Properties>
 									<token name="HorizontalFlex">0</token>
 									<token name="ItemLineAlignment">0</token>
@@ -16424,7 +16447,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="TextButton" referent="RBXEAEAC6ABEADD408384B55D78192DEFEE">
+							<Item class="TextButton" referent="RBXF5DC2792B1624D09B93533E3DCB628F9">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -16525,7 +16548,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UICorner" referent="RBX5E719C6C31364559B74F8E16AEBBEF7A">
+								<Item class="UICorner" referent="RBX9AD57911309446D9A4FF65C9CCCA26D2">
 									<Properties>
 										<UDim name="BottomLeftRadius">
 											<S>0</S>
@@ -16552,7 +16575,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="UIStroke" referent="RBX8338DC09AA3945EDBB000C3BDCAD5737">
+								<Item class="UIStroke" referent="RBX8AA80D68919D48A39F50E753E3E5F94A">
 									<Properties>
 										<token name="ApplyStrokeMode">1</token>
 										<UDim name="BorderOffset">
@@ -16581,7 +16604,7 @@ end
 									</Properties>
 								</Item>
 							</Item>
-							<Item class="TextButton" referent="RBX382EDD32AC454C9EA169FC62A46476EB">
+							<Item class="TextButton" referent="RBXF88BCE8C443A4019A752951D7D6BE50F">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -16682,7 +16705,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UICorner" referent="RBXC64B019FA420459B938A6C5D70CCDF98">
+								<Item class="UICorner" referent="RBX0A99084DB495462B956C99C8F17B756A">
 									<Properties>
 										<UDim name="BottomLeftRadius">
 											<S>0</S>
@@ -16709,7 +16732,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="UIStroke" referent="RBX4538A42F3A7F437F8D972A504FED94AE">
+								<Item class="UIStroke" referent="RBX8A0CD6AE2A834110BA9FB0E593BCE254">
 									<Properties>
 										<token name="ApplyStrokeMode">1</token>
 										<UDim name="BorderOffset">
@@ -16738,7 +16761,7 @@ end
 									</Properties>
 								</Item>
 							</Item>
-							<Item class="TextButton" referent="RBXB961F8088E8D4962A70901A1EDD592A5">
+							<Item class="TextButton" referent="RBXCBCCBA49817B44F8A27967C7891F1D9E">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -16839,7 +16862,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UICorner" referent="RBXBDC3373EECEA4E69900F28AA33208162">
+								<Item class="UICorner" referent="RBX1B54CA3F1D924A31A1D5529E8DA6D807">
 									<Properties>
 										<UDim name="BottomLeftRadius">
 											<S>0</S>
@@ -16866,7 +16889,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="UIStroke" referent="RBX9567D229BCA1436F9230291505C300B9">
+								<Item class="UIStroke" referent="RBX04D0A176B79F4BC2804A4915BD854FE0">
 									<Properties>
 										<token name="ApplyStrokeMode">1</token>
 										<UDim name="BorderOffset">
@@ -16895,7 +16918,7 @@ end
 									</Properties>
 								</Item>
 							</Item>
-							<Item class="TextButton" referent="RBX831FA66ABD73401698E916ADC50F4915">
+							<Item class="TextButton" referent="RBX3FDD375604BC4270A094276EBF05C0A4">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -16996,7 +17019,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UICorner" referent="RBXAD584B4AF7974F929A7E9B7E42DEC537">
+								<Item class="UICorner" referent="RBX0D53503708424F868757B07848D50D89">
 									<Properties>
 										<UDim name="BottomLeftRadius">
 											<S>0</S>
@@ -17023,7 +17046,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="UIStroke" referent="RBXFB01BDC366554EB9B3A40BC8A7AD2A29">
+								<Item class="UIStroke" referent="RBXA87D3815DFF345AEA483F13B0C9ACDD4">
 									<Properties>
 										<token name="ApplyStrokeMode">1</token>
 										<UDim name="BorderOffset">
@@ -17052,7 +17075,7 @@ end
 									</Properties>
 								</Item>
 							</Item>
-							<Item class="TextButton" referent="RBX7B0167491AD6497C957B93DA530926F2">
+							<Item class="TextButton" referent="RBXF49FA6D709A5487BA603525AD42ECD44">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -17153,7 +17176,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UICorner" referent="RBX88A97964901040C9B844CC7DAA25D5D3">
+								<Item class="UICorner" referent="RBX94D0FA786D1E41A9A08FBFBE83AAEB14">
 									<Properties>
 										<UDim name="BottomLeftRadius">
 											<S>0</S>
@@ -17180,7 +17203,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="UIStroke" referent="RBXF69F4ABAB105415DA24C919E76AA1BE3">
+								<Item class="UIStroke" referent="RBX4C19000A240F44088CAAAF22529E6F5F">
 									<Properties>
 										<token name="ApplyStrokeMode">1</token>
 										<UDim name="BorderOffset">
@@ -17209,7 +17232,7 @@ end
 									</Properties>
 								</Item>
 							</Item>
-							<Item class="TextButton" referent="RBX8FCC776715C443EDBC6F1F0D67B832EE">
+							<Item class="TextButton" referent="RBXD66E2A395EC44B57A9C797BED08CE0F0">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -17310,7 +17333,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UICorner" referent="RBX61E81BCD300C4EE3A4486643E4EE867F">
+								<Item class="UICorner" referent="RBXA1AE23F0BDC749CB90C4451E86A1B325">
 									<Properties>
 										<UDim name="BottomLeftRadius">
 											<S>0</S>
@@ -17337,7 +17360,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="UIStroke" referent="RBX7041F521468A4ACDB1F3256C77E0A4DF">
+								<Item class="UIStroke" referent="RBX04CD075893994B478981FC851D47CC66">
 									<Properties>
 										<token name="ApplyStrokeMode">1</token>
 										<UDim name="BorderOffset">
@@ -17367,7 +17390,7 @@ end
 								</Item>
 							</Item>
 						</Item>
-						<Item class="Frame" referent="RBXB3FFA160D7D740AF826884BAF6CC5454">
+						<Item class="Frame" referent="RBX1D69A9EA3C4A405D93E4D15564A425B0">
 							<Properties>
 								<token name="Style">0</token>
 								<bool name="Active">false</bool>
@@ -17432,7 +17455,7 @@ end
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
-							<Item class="Frame" referent="RBXA9913368CBDD403AA048CCFF086C3CB8">
+							<Item class="Frame" referent="RBX9F778835557A4179B91890463979AAD1">
 								<Properties>
 									<token name="Style">0</token>
 									<bool name="Active">false</bool>
@@ -17497,7 +17520,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="TextBox" referent="RBX921AEF6AB8964B77947953B2FE41DAAE">
+								<Item class="TextBox" referent="RBXF43CA4A177DE4038B87160FE73B58880">
 									<Properties>
 										<bool name="ClearTextOnFocus">false</bool>
 										<Font name="FontFace">
@@ -17602,7 +17625,7 @@ end
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
-									<Item class="UICorner" referent="RBXFDD87656AE324C90A5C0FF6A3B9EEF1C">
+									<Item class="UICorner" referent="RBX097850A81EF34F59AD9145387E215F82">
 										<Properties>
 											<UDim name="BottomLeftRadius">
 												<S>0</S>
@@ -17629,7 +17652,7 @@ end
 											<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										</Properties>
 									</Item>
-									<Item class="UIStroke" referent="RBX5DE408D1FEFD4B8BAFCB1C7C528FDEEC">
+									<Item class="UIStroke" referent="RBX1817792DB73446A6B186BDFE973872E6">
 										<Properties>
 											<token name="ApplyStrokeMode">1</token>
 											<UDim name="BorderOffset">
@@ -17657,7 +17680,7 @@ end
 											<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										</Properties>
 									</Item>
-									<Item class="UIPadding" referent="RBX8C7130284C914879982DD7B491F40FD8">
+									<Item class="UIPadding" referent="RBX9FFFACCB58794594B4C19240A8F6CCB2">
 										<Properties>
 											<UDim name="PaddingBottom">
 												<S>0</S>
@@ -17685,7 +17708,7 @@ end
 										</Properties>
 									</Item>
 								</Item>
-								<Item class="TextButton" referent="RBX745B55D1429345D5BC5CCEF1D4CDD68C">
+								<Item class="TextButton" referent="RBXC1B3A17D23934E6A811438EF65AA52F9">
 									<Properties>
 										<Font name="FontFace">
 											<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -17786,7 +17809,7 @@ end
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
-									<Item class="UICorner" referent="RBX6B512D63B11A4AA5A7271F6B1727BB9C">
+									<Item class="UICorner" referent="RBX7902E36552914F1A9A9DE1255E6EF115">
 										<Properties>
 											<UDim name="BottomLeftRadius">
 												<S>0</S>
@@ -17813,7 +17836,7 @@ end
 											<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										</Properties>
 									</Item>
-									<Item class="UIStroke" referent="RBXB72617A3298E4E06A3A45B4C1E82A26F">
+									<Item class="UIStroke" referent="RBXAB7C4B47D24442878AD601064F7538EA">
 										<Properties>
 											<token name="ApplyStrokeMode">1</token>
 											<UDim name="BorderOffset">
@@ -17842,7 +17865,7 @@ end
 										</Properties>
 									</Item>
 								</Item>
-								<Item class="TextButton" referent="RBX076D365725DC4570B36392F0B45C2C3A">
+								<Item class="TextButton" referent="RBXC44FE28C81DC47DCA944448CE2549A78">
 									<Properties>
 										<Font name="FontFace">
 											<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -17943,7 +17966,7 @@ end
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
-									<Item class="UICorner" referent="RBXDD34FE8650474B54B4BFC0F8DD39E040">
+									<Item class="UICorner" referent="RBXAD3DC5E279AB49DCBB5F2135BA4D005A">
 										<Properties>
 											<UDim name="BottomLeftRadius">
 												<S>0</S>
@@ -17970,7 +17993,7 @@ end
 											<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										</Properties>
 									</Item>
-									<Item class="UIStroke" referent="RBXB0684BCCF5F147D5A330C69325BC8402">
+									<Item class="UIStroke" referent="RBX7C80CC5E4DE048F181A992ACD1BCBC6D">
 										<Properties>
 											<token name="ApplyStrokeMode">1</token>
 											<UDim name="BorderOffset">
@@ -18000,7 +18023,7 @@ end
 									</Item>
 								</Item>
 							</Item>
-							<Item class="TextLabel" referent="RBX594D6EED12D94B6B92E0F53B681183E3">
+							<Item class="TextLabel" referent="RBX46E7C9F2AB2C45A896D6370FD97DF3B8">
 								<Properties>
 									<Font name="FontFace">
 										<Family><url>rbxasset://fonts/families/Montserrat.json</url></Family>
@@ -18096,7 +18119,7 @@ end
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
 							</Item>
-							<Item class="ScrollingFrame" referent="RBX2DF6CCAF8D2747B3948F0D983E7C28DB">
+							<Item class="ScrollingFrame" referent="RBX2E5CFC532B904784A4546838664DF2BA">
 								<Properties>
 									<token name="AutomaticCanvasSize">2</token>
 									<Content name="BottomImageContent">
@@ -18193,7 +18216,7 @@ end
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								</Properties>
-								<Item class="UIListLayout" referent="RBXED2C292121C74F5CA038ADDACC1FE45D">
+								<Item class="UIListLayout" referent="RBX943719735F7643DB8402AD2BE9FD7126">
 									<Properties>
 										<token name="HorizontalFlex">0</token>
 										<token name="ItemLineAlignment">0</token>
@@ -18216,7 +18239,7 @@ end
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									</Properties>
 								</Item>
-								<Item class="UIPadding" referent="RBXD231CE5C88214BF7B660E4B8EC95B09C">
+								<Item class="UIPadding" referent="RBX7DFC1FB26DD34BA0A0586B309D371951">
 									<Properties>
 										<UDim name="PaddingBottom">
 											<S>0</S>
@@ -18249,7 +18272,7 @@ end
 				</Item>
 			</Item>
 		</Item>
-		<Item class="ModuleScript" referent="RBX82FE5F6A340C42EEA2AE0B9872EA2FCE">
+		<Item class="ModuleScript" referent="RBX1849E3EB491B42AF90D04F11E0C8C2FA">
 			<Properties>
 				<Content name="LinkedSource"><null></null></Content>
 				<ProtectedString name="Source"><![CDATA[--[[
@@ -18275,7 +18298,7 @@ end
 ================================================================================
   DylomAdmin  -  README
   Admin commands GRATIS untuk Roblox. Dibuat oleh starsB969.
-  Versi: v2.9.1  |  91 command  |  PC & HP
+  Versi: v2.9.5  |  91 command  |  PC & HP
   (File ini hanya catatan, tidak dijalankan. Aman dibiarkan / dihapus.)
 ================================================================================
 
@@ -18466,7 +18489,7 @@ return nil
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			</Properties>
 		</Item>
-		<Item class="Configuration" referent="RBX10BDD34692B34BD88BF0D039F401520B">
+		<Item class="Configuration" referent="RBXC5753C4A916D4B2B8E06986DC03D4A6B">
 			<Properties>
 				<BinaryString name="AttributesSerialize"><![CDATA[EwAAAA4AAABCYW5BbHRBY2NvdW50cwMBDAAAAEJhblN0b3JlTmFtZQISAAAARHlsb21BZG1p
 bl9CYW5zX3YxDQAAAEJ1dHRvbk1pblJhbmsCAwAAAE1vZAwAAABCdXR0b25Nb2JpbGUDARAA
@@ -18484,7 +18507,7 @@ UmFua3NfdjEPAAAAVXNlUm9ibG94QmFuQVBJAwE=]]></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			</Properties>
-			<Item class="ModuleScript" referent="RBX1FC47A883EDF4DC4838539A65B95B075">
+			<Item class="ModuleScript" referent="RBXEACD6A30CD7B41CEA6DA762878D11F4C">
 				<Properties>
 					<Content name="LinkedSource"><null></null></Content>
 					<ProtectedString name="Source"><![CDATA[--[[
@@ -18555,7 +18578,7 @@ return {
 					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				</Properties>
 			</Item>
-			<Item class="Folder" referent="RBXD210981CCE034C05A8479A2F0E6C37E6">
+			<Item class="Folder" referent="RBX7829AFE7CFB2400AB9A2EBB294074C0A">
 				<Properties>
 					<Content name="ExplorerIconContent">
 						<null></null>
@@ -18573,7 +18596,7 @@ return {
 					<int64 name="SourceAssetId">-1</int64>
 					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				</Properties>
-				<Item class="Tool" referent="RBX2A1AD9889416495D95864C386A80A559">
+				<Item class="Tool" referent="RBXF4003D1E91DF4F559242FB98381DDA40">
 					<Properties>
 						<bool name="CanBeDropped">true</bool>
 						<bool name="Enabled">true</bool>
@@ -18653,7 +18676,7 @@ return {
 					</Properties>
 				</Item>
 			</Item>
-			<Item class="Folder" referent="RBX5A1682B9A812430FBF325F6A366D5864">
+			<Item class="Folder" referent="RBX6796AF44E1FE4E6FB227BC922287A2AF">
 				<Properties>
 					<Content name="ExplorerIconContent">
 						<null></null>
@@ -18671,7 +18694,7 @@ return {
 					<int64 name="SourceAssetId">-1</int64>
 					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				</Properties>
-				<Item class="Folder" referent="RBX8C00F66FCA3B427F855DEE500CEB9AD4">
+				<Item class="Folder" referent="RBXC78D19361A1D479F931C58710FF10A54">
 					<Properties>
 						<Content name="ExplorerIconContent">
 							<null></null>
@@ -18689,7 +18712,7 @@ return {
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					</Properties>
-					<Item class="Sound" referent="RBXBFCC7BACD53C4252B3CA315CACDA6448">
+					<Item class="Sound" referent="RBX571D5E69E9B246F0950FBC3206C611E2">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -18717,7 +18740,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Sound" referent="RBX1F274D5D60AB4979B5F8DD3B9103F645">
+					<Item class="Sound" referent="RBX686399E55C81464BB548CE2945A06F7E">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -18745,7 +18768,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Sound" referent="RBXA4F7581593F54FC6ABB242CE92A0B640">
+					<Item class="Sound" referent="RBX4F1BFCB51F1B4BB2A3D3045380F42178">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -18773,7 +18796,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Sound" referent="RBX367EA458BD1149D994FD6A10DA585DBD">
+					<Item class="Sound" referent="RBXE4E8877F235448F3A5879B2C6CF1C0B8">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -18801,7 +18824,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Sound" referent="RBXAEFFA4943DB746B3ADFA3622A6B39426">
+					<Item class="Sound" referent="RBX1B13A99478834C4D9C30DAE3070D62D7">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -18829,7 +18852,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Sound" referent="RBX88C6264FF54A400A952341DEDE1FD06E">
+					<Item class="Sound" referent="RBXD9F9EB7880C048F796327CDC63E21FFA">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -18857,7 +18880,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Sound" referent="RBX088590CDFB604C3EBEA81CD9FDEF2203">
+					<Item class="Sound" referent="RBXB3D49D7076F348429DECA754E1147B15">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -18885,7 +18908,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Sound" referent="RBXBBCF2E8A7F3F4A6D8F93AF645C15A23C">
+					<Item class="Sound" referent="RBX5C88DA157FDF4E9A8C5DA2CC403D24CB">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -18913,7 +18936,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Sound" referent="RBX80A5F75CFD6D49E2BEC8C07248F4CD53">
+					<Item class="Sound" referent="RBX1BE375FCB1C943C5B00AEB19C0320FF4">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -18941,7 +18964,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Sound" referent="RBXD6119B24CC084CE3B9F08D1E76D5B58D">
+					<Item class="Sound" referent="RBXE486ABC264FA45E8A6E5EB999D3DD150">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -18969,7 +18992,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Sound" referent="RBXAB4F2D87EA1442929664F539AD373BB6">
+					<Item class="Sound" referent="RBX6F337B39D93047F69649F4C2BFAB2D93">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -18997,7 +19020,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Sound" referent="RBXCD034A672C69413085FE16DD3FE81119">
+					<Item class="Sound" referent="RBXDC86CEF4653A412CBFC60E9D1067180E">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -19025,7 +19048,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Sound" referent="RBX31C6135333C049748020650EF6188C06">
+					<Item class="Sound" referent="RBXD4A7D09E5B1C45AE9099ADB7440D3B20">
 						<Properties>
 							<bool name="AcousticSimulationEnabled">true</bool>
 							<Content name="AudioContent">
@@ -19054,7 +19077,7 @@ return {
 						</Properties>
 					</Item>
 				</Item>
-				<Item class="Model" referent="RBX216C8C5869B540E7BB7FD2F3C2457B23">
+				<Item class="Model" referent="RBXDA00732B08C1424CB8DE77273803D691">
 					<Properties>
 						<Content name="ExplorerIconContent">
 							<null></null>
@@ -19110,7 +19133,7 @@ return {
 						<int64 name="SourceAssetId">876882373</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					</Properties>
-					<Item class="MeshPart" referent="RBX9B1A517216764A3BB643E2249A6265EF">
+					<Item class="MeshPart" referent="RBX790F1B4D4DBB41D885B4E50408F37DCC">
 						<Properties>
 							<bool name="DoubleSided">true</bool>
 							<bool name="HasJointOffset">false</bool>
@@ -19251,7 +19274,7 @@ return {
 						</Properties>
 					</Item>
 				</Item>
-				<Item class="Model" referent="RBXA4B2B8902AE840C2AACFCCA07BE63234">
+				<Item class="Model" referent="RBXD7E52B04599B43B8BCF8B1FCB22EE93D">
 					<Properties>
 						<Content name="ExplorerIconContent">
 							<null></null>
@@ -19307,7 +19330,7 @@ return {
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					</Properties>
-					<Item class="MeshPart" referent="RBX3FF97A1B7B94488E86DF6FF9ECE34DBB">
+					<Item class="MeshPart" referent="RBXF348EE6A4DC645AAA0E6C8E868D73977">
 						<Properties>
 							<bool name="DoubleSided">false</bool>
 							<bool name="HasJointOffset">false</bool>
@@ -19447,7 +19470,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX8CD27AC4B427480587EEDCC18846903C">
+					<Item class="Part" referent="RBX403F3C18A2BA41F39C4941F3A776C150">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -19547,7 +19570,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="MeshPart" referent="RBX8487A559DC4D4284B1C26F241A01D458">
+					<Item class="MeshPart" referent="RBXDC60360456D44C87BD16646CEF4D7032">
 						<Properties>
 							<bool name="DoubleSided">false</bool>
 							<bool name="HasJointOffset">false</bool>
@@ -19687,7 +19710,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX4258662603E04A879179497C2EEF02DC">
+					<Item class="Part" referent="RBX0BC86C23481140B5AE94E9FE3AF338E5">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -19787,7 +19810,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="MeshPart" referent="RBX8F1DB0BA71EF48B3BB38845D8E6DC7E4">
+					<Item class="MeshPart" referent="RBXB67815344F1144E395310CA397B8B95B">
 						<Properties>
 							<bool name="DoubleSided">false</bool>
 							<bool name="HasJointOffset">false</bool>
@@ -19927,7 +19950,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="MeshPart" referent="RBXBB66FA06CB6A4DF7B93F6E941708C693">
+					<Item class="MeshPart" referent="RBX4F91B127A3E647BC9FDB14B3464C8F94">
 						<Properties>
 							<bool name="DoubleSided">false</bool>
 							<bool name="HasJointOffset">false</bool>
@@ -20067,7 +20090,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="MeshPart" referent="RBXF378498D305B47A7A32974BB4C42D7EC">
+					<Item class="MeshPart" referent="RBX1E29C73FD30442588E015A2C14E4FB20">
 						<Properties>
 							<bool name="DoubleSided">false</bool>
 							<bool name="HasJointOffset">false</bool>
@@ -20207,7 +20230,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="MeshPart" referent="RBX8431BFABD4974D0896E32D7FA1120859">
+					<Item class="MeshPart" referent="RBX404B84E5ED3743EBA319DFA2CE10DFCB">
 						<Properties>
 							<bool name="DoubleSided">false</bool>
 							<bool name="HasJointOffset">false</bool>
@@ -20346,7 +20369,7 @@ return {
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
-						<Item class="Decal" referent="RBX827C4B606372415FA5A3407130119C5E">
+						<Item class="Decal" referent="RBX65893D949397418B8C706CAA3250EBB8">
 							<Properties>
 								<bool name="AutoLocalize">true</bool>
 								<Color3 name="Color3">
@@ -20402,7 +20425,7 @@ return {
 							</Properties>
 						</Item>
 					</Item>
-					<Item class="MeshPart" referent="RBXEEBC4F4CA4AB4CE8A903EBC120B3529B">
+					<Item class="MeshPart" referent="RBX3FE0CD64DAA243CC9FCDE3B5FFEE1195">
 						<Properties>
 							<bool name="DoubleSided">false</bool>
 							<bool name="HasJointOffset">false</bool>
@@ -20542,7 +20565,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="MeshPart" referent="RBX700E7742B5D04EE8B5A4EF08C5965B8D">
+					<Item class="MeshPart" referent="RBX35962E01FD6041ACAC2CE648919863A3">
 						<Properties>
 							<bool name="DoubleSided">false</bool>
 							<bool name="HasJointOffset">false</bool>
@@ -20682,7 +20705,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX20DBD5EFB5874734AA96F6606B23D6CA">
+					<Item class="Part" referent="RBX9808644B99E94D409B0BD28E12FE0F4B">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -20782,7 +20805,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="MeshPart" referent="RBX6427A9B550244FA18BFFDEAFA101567E">
+					<Item class="MeshPart" referent="RBX200FC07ABA6E43168CAA62C9D66BE8BC">
 						<Properties>
 							<bool name="DoubleSided">false</bool>
 							<bool name="HasJointOffset">false</bool>
@@ -20922,7 +20945,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="MeshPart" referent="RBX29BF1510E85442B9B9C0743ACD8C0E69">
+					<Item class="MeshPart" referent="RBXECDED751A3454C838C368D08F5936C32">
 						<Properties>
 							<bool name="DoubleSided">false</bool>
 							<bool name="HasJointOffset">false</bool>
@@ -21062,7 +21085,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXB00C572A696E4380853F2868A72ACF7A">
+					<Item class="Part" referent="RBX6913308041C24E9180418D430AA63692">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -21162,7 +21185,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX60426FAD494B45D5823702772441F16B">
+					<Item class="Part" referent="RBX18DD3A0A11444743AF27EC8A9C3C9D35">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -21262,7 +21285,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX1D4C8F8DF5CB4C4587230736B6707AF1">
+					<Item class="Part" referent="RBX4B501C28793E4879BF3E0B6CA4841E54">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -21362,7 +21385,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXBA11EAF5601D426288B43694A157F12B">
+					<Item class="Part" referent="RBXC3A4078C49384BD582354956839001A2">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -21462,7 +21485,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX99381250D2CC4BB99D2BC0AC05F13557">
+					<Item class="Part" referent="RBX5E132C58CC9242E2B4848D9147DAC387">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -21562,7 +21585,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX4C7329B3B0D64DF786246DEC61C2D413">
+					<Item class="Part" referent="RBX51C8D2853CFB4084B902334134530A77">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -21662,7 +21685,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX8D5F154BFA044085BF8A508C21210757">
+					<Item class="Part" referent="RBX9809261155AC403C969E308067CA4DDC">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -21762,7 +21785,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXADC8571CD4134B618F69A7C2B13508DB">
+					<Item class="Part" referent="RBX4C389FD20737477DB2779F72E44A4448">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -21862,7 +21885,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX07626037FB884F02B876311BA873D5E8">
+					<Item class="Part" referent="RBXBCB70FC6A5F846E5A31C2DF23DA486EC">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -21962,7 +21985,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX6D7F086A1C7446D6BFF64E2E370C4F57">
+					<Item class="Part" referent="RBX8D56FEBACD4E4E91B289B90F6FE7A977">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -22062,7 +22085,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX6CD081D7D88E4101BE43B6E420FBEE08">
+					<Item class="Part" referent="RBXDBAE53DB4B94440F8D624A9ACDF39883">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -22162,7 +22185,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXCD1566EF794F4A11924CFFD4DADD2861">
+					<Item class="Part" referent="RBX6C67BF38F4584D4B9EB82924FBC0D6D9">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -22262,7 +22285,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXC399035A19E54EC581761789AA2EFC1A">
+					<Item class="Part" referent="RBX9C18348C08214C67A059371BA97DEBBB">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -22362,7 +22385,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXAB994D7671264C7586CFBD8BAA2D307F">
+					<Item class="Part" referent="RBX357C873FEBB348C1AB38858599A8586D">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -22462,7 +22485,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXDCB6371E5CED48C9AE0622437B103C0C">
+					<Item class="Part" referent="RBX7C06D6499A9142D985B2771ED1193459">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -22562,7 +22585,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX8623687038804E7BB0F5B581BC87C998">
+					<Item class="Part" referent="RBXAD5C73A0E9E24ECCA3F2A49C8B84A48D">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -22662,7 +22685,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX6BC4AEF000BA42C890E35A55CF7F3D00">
+					<Item class="Part" referent="RBX7A35897D9FE141BA9DF73849FA87220F">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -22762,7 +22785,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXB8235981173441E589F3FAF2EEE21063">
+					<Item class="Part" referent="RBX052A35070D1D46198C5239C90333F837">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -22862,7 +22885,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXCEC64EDDD0E84A6C8B16C54BF929055D">
+					<Item class="Part" referent="RBX227E999D13984CF08E1E51BFF37E9137">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -22962,7 +22985,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX6802970BEBB04CC5A0B5A5013047C938">
+					<Item class="Part" referent="RBX07CF4CEAC0C644A6B4424C274E10F12C">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -23062,7 +23085,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXC4FEB62B74A844209BDF3E5DFC661355">
+					<Item class="Part" referent="RBX5423BCD2A2B44FFFA4D477C377F7E710">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -23162,7 +23185,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX2E28659D91E14E889B3113B46A0CA764">
+					<Item class="Part" referent="RBXFFDFAE481FEC4B4586F49EC24EA10DCC">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -23262,7 +23285,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXBC0B1DBB9D0E4CA4A905DAEDAF8AB5C4">
+					<Item class="Part" referent="RBX53352F5C41004C89B3E63787E68D96FC">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -23362,7 +23385,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX59510A5E504B4ED6BD9DA21E361A58EA">
+					<Item class="Part" referent="RBX5027718328BF477BB0E302C915B9F416">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -23462,7 +23485,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXE30C184CC9A24475B45FC290BC5CC2A1">
+					<Item class="Part" referent="RBXE7F5241210A34ED18C40CF73AEF2C929">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -23562,7 +23585,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXEEE45B421F88480F81EB446763F26269">
+					<Item class="Part" referent="RBX79D7A668D2B54DA9B56D9BE648452040">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -23662,7 +23685,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX29E7FC64E8194780BFABFF08854DF4C8">
+					<Item class="Part" referent="RBX8AAB3703DB8D467686B86B37225C7FD0">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -23762,7 +23785,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXA2675C267D7643FA9B09D13D2399E9DA">
+					<Item class="Part" referent="RBXFEBF9AAF738C4271AA8B336309102EFD">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -23862,7 +23885,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXC885A8F76C1F49A88207DD06C32EDD08">
+					<Item class="Part" referent="RBX6489855ED01948B7946474E283FA6249">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -23962,7 +23985,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX35C7AC729907487AB66628D5C3D37AE4">
+					<Item class="Part" referent="RBXE99A158DEB404C7296BC242556639EF8">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -24062,7 +24085,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX7C6EC6F5DDC64945BEB9C036191382E2">
+					<Item class="Part" referent="RBX44CD631D245A439990C3DEBE0B7DEC60">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -24162,7 +24185,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXCE46D6D7983943808B40658FD2C9958B">
+					<Item class="Part" referent="RBXD085FE87CDB94C96B017CA387791452B">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -24262,7 +24285,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX167989D03A2A409A8223B1CDB17358D4">
+					<Item class="Part" referent="RBX9C209F246E584B65A9AA44FBDDB252B7">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -24362,7 +24385,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX4C7DCB5763DF4962AE85FE0A57C837FF">
+					<Item class="Part" referent="RBX9331C7201DB5410E8AA9F936B6D3BA58">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -24462,7 +24485,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX1E1F4B01844F4C1F9F37AD9B1E07E649">
+					<Item class="Part" referent="RBXB7165D8DF5EB4E66AC4DCBD961A1CF66">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -24562,7 +24585,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX38DB0BC7D17945DC8BC7EA5071214FF1">
+					<Item class="Part" referent="RBX77F6F06AFFE74B3BB5D8644DC8A3C7CC">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -24662,7 +24685,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX86B26DD6F62A4271B21EB01A22E4BFA9">
+					<Item class="Part" referent="RBX0C816936A9584C59B37D38FFCC1986B4">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -24762,7 +24785,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXFDCA01DC815D42A3A182506DFC2C5B49">
+					<Item class="Part" referent="RBX82C880141E89434097D4D856BED4974E">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -24862,7 +24885,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXB1C0F9856E514F389F85C72D115C1CEE">
+					<Item class="Part" referent="RBXC9B86EC82ED3496CB1CC14F52BB9FA65">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -24962,7 +24985,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXE1A566482D22468295407F84333FE044">
+					<Item class="Part" referent="RBXA8B93C1BB51D446CA7F01E6BFBE4EFB1">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -25062,7 +25085,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX5D87104CB4184F3CA61EFCC85A5F7751">
+					<Item class="Part" referent="RBXC5D67E83CAF742AC8E3C8EA8A3322451">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -25162,7 +25185,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXE933FBDB391341349FBADE9FBFC1C0A1">
+					<Item class="Part" referent="RBX23C63FC11714416AB7AFF7897C199B6D">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -25262,7 +25285,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX799054D47C0142B4B8B5CE8ECDE86EDA">
+					<Item class="Part" referent="RBX04E13EB59AAF43888E1B462B90BCCECF">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -25362,7 +25385,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX93845E0A74824F90A0098E4EC243CD01">
+					<Item class="Part" referent="RBX75C7138CA9464EAE94341D259CE491AC">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -25462,7 +25485,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX6F5DC537011D46B69058350B9E57844D">
+					<Item class="Part" referent="RBXFD4E83C676124BB598E4B855C30B084A">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -25562,7 +25585,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX053B1060DC5D44289DD2985ABAC86FF1">
+					<Item class="Part" referent="RBX039EAE1F56734D00BE52536E9CBE3F22">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -25662,7 +25685,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX1DD1CFD814A34C138B7539BE14885EEE">
+					<Item class="Part" referent="RBX93C011963D8247A681CEB4050822C925">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -25762,7 +25785,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX7C3941E26FF040DF8B4E8AB6B50FFB0A">
+					<Item class="Part" referent="RBX8EBF831A3AF6475F8F35BA5386FF02A4">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -25862,7 +25885,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX74077ACA52DB4114A9938C5666A7C287">
+					<Item class="Part" referent="RBXC2CD5E14E9EA4CE7B8D84A7E9A5D2940">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -25962,7 +25985,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXD587EFD6962A49D791E446C7DA70881B">
+					<Item class="Part" referent="RBX8297308B25EC48EB9026D23404FA9B00">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -26062,7 +26085,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX8CDA422DCBFB4155BD87AF130F59C936">
+					<Item class="Part" referent="RBXE82F66AC0B734C2DBBBD70D6CB3D291B">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -26162,7 +26185,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX87194EE17E284BA6BAA80C3E92829265">
+					<Item class="Part" referent="RBX5FC24E8DA3F943539A1A69C692C01CF9">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -26262,7 +26285,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX1B9A5CFC469E432E9D3D0C97F2F4CFFA">
+					<Item class="Part" referent="RBXCD292EC671DF4F15912053A909E4F7C9">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -26362,7 +26385,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXCDDA4723BDE14B879D44DFCD13660DCB">
+					<Item class="Part" referent="RBX09A1FAC29E78481BADD2321FF056F4E0">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -26462,7 +26485,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXB490EDC71FC549CEB7DC0226C61EAEE2">
+					<Item class="Part" referent="RBX491B80ED89434D9DAC811E411A12AEE9">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -26562,7 +26585,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXD8F4F13C65E84268B08509A8EB5343E5">
+					<Item class="Part" referent="RBXF564D831DE514E9F864DF35D45948DD6">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -26662,7 +26685,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX9580D419E7B44FC3A4BBA518353D1621">
+					<Item class="Part" referent="RBXA80AE2FAB2094D788CE4177FD6DDF8BF">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -26762,7 +26785,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXEA1884CE39BA4D69A48D69FF47036F19">
+					<Item class="Part" referent="RBX232D513EAF5E4515BFB7B6C29FE10727">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -26862,7 +26885,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX5CF5368503B941EEAC3DF128542E31CB">
+					<Item class="Part" referent="RBX0D59CD75693E41E7B5061393E2FF6BDE">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -26962,7 +26985,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX599C98ACE55043858E6370AF29D0DC42">
+					<Item class="Part" referent="RBX70B56F2574AC40969829DAB01114F6DA">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -27062,7 +27085,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX706842BB0C384A9183AE28AC6F47265B">
+					<Item class="Part" referent="RBX7E5E6AA9630B48B7AAB747509CE17195">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -27162,7 +27185,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXA70BCF48F9934F5F85F0176F2EECEAC9">
+					<Item class="Part" referent="RBXE995F49CCE75434B8A4CD8E6ED29E04E">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -27262,7 +27285,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXB08449417F974676B2D582F3B05EAB2D">
+					<Item class="Part" referent="RBXE329143EA62042ECB2D2CAFA761F803A">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -27362,7 +27385,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXEB099057A09D43AC89CA7BCA2F31D648">
+					<Item class="Part" referent="RBXCCB7DB3DDF8A4C71BC43078F8E21C4F3">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -27462,7 +27485,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX4602D761AE704FC88745CF8E59017002">
+					<Item class="Part" referent="RBXA506C958E72349A9904195835EBA7FE4">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -27562,7 +27585,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXCA6DA3B99A424E9E8D9718AF66492890">
+					<Item class="Part" referent="RBXD96147C187FF4395AC0F135929BAAEC9">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -27662,7 +27685,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX8C3A951D1C3C4B39A10A6199EC09D1E4">
+					<Item class="Part" referent="RBX4A8F858CA35646BE9A0F66819484A180">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -27762,7 +27785,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX99415F6C58DB45E1862F8B68223D344B">
+					<Item class="Part" referent="RBX4D2DB944960141BB9BE7E6C866CEDAAE">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -27862,7 +27885,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXFF204A5CA67E42CDB7E35F8414225090">
+					<Item class="Part" referent="RBX76F92DD0136B4E74B7EBFA3CFE772AAB">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -27962,7 +27985,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX05C7FA4D31714B839E7E1A7F82F26445">
+					<Item class="Part" referent="RBX15F38E4B773C4EAAA69A7ADB17CB9662">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -28062,7 +28085,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXD47ACDDE23F04380BE88AC50E615AD75">
+					<Item class="Part" referent="RBXA785F58ED0F044B9AF3BC6E53AF7C58F">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -28162,7 +28185,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX7D3C7D3F7EDE4ABCB39984E7021CF8D2">
+					<Item class="Part" referent="RBXD09E9E61DF9D457EB7AE9E225A303F29">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -28262,7 +28285,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX675176B9896D465E94F07F77C5E80414">
+					<Item class="Part" referent="RBX177E86F534BC4E31BA73C670E71CFD0D">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -28362,7 +28385,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX2F41B3BC0EEF4904B3841466C7E5CB0D">
+					<Item class="Part" referent="RBX4141743E077348EF93C4AEF23DD633F9">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -28462,7 +28485,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBX69CEAF9C2BBF4F1C9BD1B5F726825643">
+					<Item class="Part" referent="RBX0FA0EE76729A4FCCAAF8020F94978303">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -28562,7 +28585,7 @@ return {
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
 					</Item>
-					<Item class="Part" referent="RBXAFC6F57789F540F1BE2FEFFE8BDE13D9">
+					<Item class="Part" referent="RBX01F253AA5C7D456DA7D2839A51965617">
 						<Properties>
 							<token name="shape">2</token>
 							<token name="formFactorRaw">1</token>
@@ -28663,7 +28686,7 @@ return {
 						</Properties>
 					</Item>
 				</Item>
-				<Item class="Model" referent="RBXB4137B856977438B9545FC7B60A1B3D0">
+				<Item class="Model" referent="RBX1CDAD414CCF14461A9F2A86338A97682">
 					<Properties>
 						<Content name="ExplorerIconContent">
 							<null></null>
@@ -28719,7 +28742,7 @@ return {
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					</Properties>
-					<Item class="Part" referent="RBX1DDB47478E8547CBBCEB25BDC5E651BA">
+					<Item class="Part" referent="RBX5CA3D7D6748D4360B192D433A071396F">
 						<Properties>
 							<token name="shape">1</token>
 							<token name="formFactorRaw">1</token>
@@ -28818,7 +28841,7 @@ return {
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
-						<Item class="Decal" referent="RBX541E895EBC3D42EFBCD3F0180EC4E8E8">
+						<Item class="Decal" referent="RBX3EDBED4C192348E597B4666362685548">
 							<Properties>
 								<bool name="AutoLocalize">true</bool>
 								<Color3 name="Color3">
@@ -28873,7 +28896,7 @@ return {
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="Decal" referent="RBX5450205169394A32A0C020D5EAC536FF">
+						<Item class="Decal" referent="RBX6F52F5FA3AB146D998BE03C5E08EEFCA">
 							<Properties>
 								<bool name="AutoLocalize">true</bool>
 								<Color3 name="Color3">
@@ -28928,7 +28951,7 @@ return {
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="Decal" referent="RBXD125C144083941E7B8E8F4501BEAB382">
+						<Item class="Decal" referent="RBX20468E4E5F174B8A9BEFCBE244AC0D83">
 							<Properties>
 								<bool name="AutoLocalize">true</bool>
 								<Color3 name="Color3">
@@ -28983,7 +29006,7 @@ return {
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="Decal" referent="RBX48A1F4A5D546417587AB2B385F578F10">
+						<Item class="Decal" referent="RBX58B2F06EEEBC4241BD7657BF4EF36D91">
 							<Properties>
 								<bool name="AutoLocalize">true</bool>
 								<Color3 name="Color3">
@@ -29038,7 +29061,7 @@ return {
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="Decal" referent="RBXE750394125714486A1A0FEDBAC11EF0D">
+						<Item class="Decal" referent="RBX420D0154501A494D9BDED56516D05FF7">
 							<Properties>
 								<bool name="AutoLocalize">true</bool>
 								<Color3 name="Color3">
@@ -29093,7 +29116,7 @@ return {
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="Decal" referent="RBXAE95AEBDB01D4909A05D6DB33138B00C">
+						<Item class="Decal" referent="RBX1FC3C502AC844D4693E171C330D3C6AE">
 							<Properties>
 								<bool name="AutoLocalize">true</bool>
 								<Color3 name="Color3">
@@ -29150,7 +29173,7 @@ return {
 						</Item>
 					</Item>
 				</Item>
-				<Item class="Part" referent="RBXD15631601BBF407F805D669096432B8F">
+				<Item class="Part" referent="RBX1E0E49FF029546C98AF644BD302FCE87">
 					<Properties>
 						<token name="shape">1</token>
 						<token name="formFactorRaw">1</token>
@@ -29249,7 +29272,7 @@ return {
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					</Properties>
-					<Item class="Attachment" referent="RBX6B59AE8FF9E64BAE9A111D5887F95D31">
+					<Item class="Attachment" referent="RBX810768A56010442BB3FF830A39037CEE">
 						<Properties>
 							<CoordinateFrame name="CFrame">
 								<X>0</X>
@@ -29274,7 +29297,7 @@ return {
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						</Properties>
-						<Item class="ParticleEmitter" referent="RBX7A97AD882893426DBA2F4468EE209676">
+						<Item class="ParticleEmitter" referent="RBX6465B6D7A2F14373BA67500C31201420">
 							<Properties>
 								<Vector3 name="Acceleration">
 									<X>0</X>
@@ -29353,7 +29376,7 @@ return {
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ParticleEmitter" referent="RBX2BD80F74407C4ED3BEA020C136BA863E">
+						<Item class="ParticleEmitter" referent="RBX8CC6AC36D39A409786E29AFBD0A3EFD3">
 							<Properties>
 								<Vector3 name="Acceleration">
 									<X>0</X>
@@ -29432,7 +29455,7 @@ return {
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ParticleEmitter" referent="RBXDC8BAB9620A44456AD9AFF605F29269A">
+						<Item class="ParticleEmitter" referent="RBX02CB2BC542454D6084C98400C3AD3692">
 							<Properties>
 								<Vector3 name="Acceleration">
 									<X>0</X>
@@ -29511,7 +29534,7 @@ return {
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ParticleEmitter" referent="RBXA604535B4F884C849D6B7A92CE3A6AEE">
+						<Item class="ParticleEmitter" referent="RBXE89BE04A79AE4C9CAFE582E5D14510BC">
 							<Properties>
 								<Vector3 name="Acceleration">
 									<X>0</X>
@@ -29590,7 +29613,7 @@ return {
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							</Properties>
 						</Item>
-						<Item class="ParticleEmitter" referent="RBX9AB8DC57406444C3BC7E9DD55BB7F664">
+						<Item class="ParticleEmitter" referent="RBX3DF575C164B7413795F2A0C94ACDF8D6">
 							<Properties>
 								<Vector3 name="Acceleration">
 									<X>0</X>
@@ -29672,7 +29695,7 @@ return {
 					</Item>
 				</Item>
 			</Item>
-			<Item class="Folder" referent="RBXF10969337C2842048D20574C373417A5">
+			<Item class="Folder" referent="RBX04F59068527A46F39539CB939320A818">
 				<Properties>
 					<Content name="ExplorerIconContent">
 						<null></null>
@@ -29690,7 +29713,7 @@ return {
 					<int64 name="SourceAssetId">-1</int64>
 					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				</Properties>
-				<Item class="ModuleScript" referent="RBX97901A1EF6544F0C94F55B7EB80B790E">
+				<Item class="ModuleScript" referent="RBXA6733732650B437A958E0717CCEE764C">
 					<Properties>
 						<Content name="LinkedSource"><null></null></Content>
 						<ProtectedString name="Source"><![CDATA[--[[

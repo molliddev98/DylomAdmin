@@ -4,7 +4,7 @@
 
 > DylomAdmin **gratis untuk semua** dan akan tetap gratis.
 
-**Versi terbaru:** v2.9.4 · 91 command · PC & HP
+**Versi terbaru:** v2.9.5 · 91 command · PC & HP
 
 ---
 
